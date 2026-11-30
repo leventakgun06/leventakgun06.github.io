@@ -1870,5 +1870,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/violet-brinson.jpg-thumb-detay.webp"
       }
     ]
+  },
+    {
+    "id": "53",
+    "title": "Deception",
+    "genres": ["Gizem", "Dram", "Suç"],
+    "rating": 7.4,
+    "seasons": "1 Sezon",
+    "year": "2018",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/deception-2018.jpg-thumb-detay.webp",
+    "description": "Ünlü illüzyonist Cameron Black’in (Cutmore-Scott) kariyeri, adının bir skandala karışmasıyla tehlikeye girer ve suçlu durumuna düşer. Ancak FBI, Cameron'a bir fırsat sunar: Hayatının karşılığında, ajanların suçluları yakalamasına ya da onların kullandığı yöntemleri boşa çıkarmasına yardımcı olacak icatlar geliştirmesini isterler. Bu teklifi kabul eden Cameron, sahne sanatındaki yeteneklerini suçluları yakalamakta kullanan özel bir danışman olarak çalışmaya başlar.",
+    "cast": [
+      {
+        "id": "c209",
+        "name": "Jack Cutmore-Scott",
+        "character": "Cameron Black",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/jack-cutmore-scott.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c210",
+        "name": "Ilfenesh Hadera",
+        "character": "Kay Daniels",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/ilfenesh-hadera.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c211",
+        "name": "Lenora Circhlow",
+        "character": "Dina Clark",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/lenora-crichlow.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c212",
+        "name": "Amaury Nolasco",
+        "character": "FBI Agent Mike",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/amaury-nolasco.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
