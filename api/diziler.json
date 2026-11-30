@@ -1906,5 +1906,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/amaury-nolasco.jpg-thumb-detay.webp"
       }
     ]
+  },
+   {
+    "id": "54",
+    "title": "Turner & Hooch",
+    "genres": ["Komedi", "Dram", "Suç"],
+    "rating": 6.6,
+    "seasons": "1 Sezon",
+    "year": "2021",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/turner-hooch-2021.jpg-thumb-detay.webp",
+    "description": "Hırslı ve kuralcı bir ABD Marshallı olan Scott Turner, beklenmedik bir şekilde büyük ve yaramaz bir köpeği miras alır. Başlangıçta bu durumdan hoşnutsuz olan Turner, zamanla bu asi köpeğin, düşündüğünden çok daha fazla ihtiyaç duyduğu bir ortak olduğunu fark eder. İkili, beklenmedik bir dostluğun temellerini atarken, Turner'ın hayatı da kökten değişir.",
+    "cast": [
+      {
+        "id": "c213",
+        "name": "Josh Peck",
+        "character": "Scott Turner",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/josh-peck.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c214",
+        "name": "Lyndsy Fonseca",
+        "character": "Laura Turner",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/lyndsy-fonseca.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c215",
+        "name": "Carra Patterson",
+        "character": "Jessica Baxter",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/carra-patterson.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c216",
+        "name": "Vanessa Lengies",
+        "character": "Erica Mounir",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/vanessa-lengies.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
