@@ -1942,5 +1942,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/vanessa-lengies.jpg-thumb-detay.webp"
       }
     ]
+  },
+    {
+    "id": "55",
+    "title": "Take Two",
+    "genres": ["Komedi", "Dram", "Suç"],
+    "rating": 7.1,
+    "seasons": "1 Sezon",
+    "year": "2018",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/take-two-2018.jpg-thumb-detay.webp",
+    "description": "Sam Swift, popüler bir polis dizisinin eski yıldızı olarak tanınmaktadır. Rehabilitasyon sürecini tamamladıktan sonra kariyerinde yeni bir başlangıç yapmaya hazırlanan Sam, gelen ilk iş fırsatını değerlendirmek için belirli bir süre özel bir dedektifle çalışmak zorundadır. Avukatının yardımıyla, Sam kendini dedektif Eddie'nin yanında bulur. Sam, oyunculuk yetenekleri ve televizyon dizisindeki deneyimi sayesinde işe hızla uyum sağlar ve ilk davasında becerilerini kanıtlar. Sam'in şöhreti hızla yayılır ve Eddie, müşterilerden Sam'le birlikte çalışmaları şartıyla iş teklifleri almaya başlar. Böylece Sam, gerçek hayatında da bir özel dedektif olarak görev yapmaya başlar.",
+    "cast": [
+      {
+        "id": "c217",
+        "name": "Eddie Cibrian",
+        "character": "Eddie Valetik",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/eddie-cibrian.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c218",
+        "name": "Rachel Bilson",
+        "character": "Sam Swift",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/rachel-bilson.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c219",
+        "name": "Xavi de Guzman",
+        "character": "Berto Vasquez",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/xavier-de-guzman.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c220",
+        "name": "Alice Lee",
+        "character": "Monica",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/alice-lee-luk-yu.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
