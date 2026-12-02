@@ -1978,5 +1978,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/alice-lee-luk-yu.jpg-thumb-detay.webp"
       }
     ]
+  },
+  {
+    "id": "56",
+    "title": "Shades of Blue",
+    "genres": ["Aksiyon", "Dram", "Suç"],
+    "rating": 7.0,
+    "seasons": "3 Sezon",
+    "year": "2016",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/shades-of-blue-2016.jpg-thumb-detay.webp",
+    "description": "Harlee McCord, FBI'ın yolsuzlukla mücadele biriminde çalışmaya başlayan bir ajan olarak hem kariyerine hem de ailesine odaklanmak zorundadır. Tek başına çocuk büyüten bir anne olan McCord, gizli görevini sürdürürken ailesi ile iş hayatı arasında hassas bir denge kurmalıdır.",
+    "cast": [
+      {
+        "id": "c221",
+        "name": "Jeniffer Lopes",
+        "character": "Det. Harlee Santos",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/jennifer-lopez.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c222",
+        "name": "Ray Liotta",
+        "character": "Lt. Matt Wozniak",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/ray-liotta.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c223",
+        "name": "Drea de Matteo",
+        "character": "Tess Nazario",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/drea-de-matteo.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c224",
+        "name": "Sarah Jeffery",
+        "character": "Cristina Santos",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/sarah-jeffery.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
