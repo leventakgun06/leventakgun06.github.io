@@ -2014,5 +2014,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/sarah-jeffery.jpg-thumb-detay.webp"
       }
     ]
+  },
+  {
+    "id": "57",
+    "title": "The Enemy Within",
+    "genres": ["Gerilim", "Dram", "Suç"],
+    "rating": 7.1,
+    "seasons": "1 Sezon",
+    "year": "2019",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/the-enemy-within-2019.jpg-thumb-detay.webp",
+    "description": "Erica Shepherd, geçmişte CIA için çalışmış, ancak şimdi vatan haini olarak damgalanmış ve yüksek güvenlikli bir hapishanede cezalandırılan bir kişidir. Halk tarafından nefret edilen Erica, ülkeye karşı tehdit oluşturan ve yakalanması zor suçluların varlığı nedeniyle yeniden gündeme gelir. FBI ajanı Will Keaton, bu suçluları yakalayabilmek için onların zihniyetine yakın birine ihtiyaç duyar. Bu amaçla, Erica ile işbirliği yaparak FBI için çalışmasını sağlar ve hapishaneden çıkarılır. Erica, özgürlüğü karşılığında suçluların izini sürmek için uzmanlığını kullanmaya başlar.",
+    "cast": [
+      {
+        "id": "c225",
+        "name": "Jennifer Carpenter",
+        "character": "Erica Shepherd",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/jennifer-carpenter.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c226",
+        "name": "Morris Chestnut",
+        "character": "Will Keaton",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/morris-chestnut.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c227",
+        "name": "Raza Jaffrey",
+        "character": "Daniel Zain",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/raza-jaffrey.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c228",
+        "name": "Kelli Garner",
+        "character": "Kate Ryan",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/kelli-garner.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
