@@ -2050,5 +2050,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/kelli-garner.jpg-thumb-detay.webp"
       }
     ]
+  },
+  {
+    "id": "58",
+    "title": "Nemesis",
+    "genres": ["Aksiyon", "Dram", "Suç"],
+    "rating": 6.1,
+    "seasons": "1 Sezon",
+    "year": "2026",
+    "poster": "",
+    "description": "Los Angeles'ın yeraltı dünyasının nabzını tutan, azılı bir hırsız çetesinin lideri, şehri saran bir dizi ustaca soygunla emniyet güçlerini adeta alaya almaktadır. Bu cüretkâr eylemlerin peşine düşen, görevine tutkuyla bağlı ve amansız bir dedektif, hırsızın her adımını titizlikle takip ederek onu köşeye sıkıştırmaya yemin eder. Zekice planlanmış stratejiler ve nefes kesen kovalamacalarla dolu bu kedi-fare oyununda, iki usta zihin karşı karşıya gelirken, Los Angeles sokakları amansız bir mücadeleye sahne olacaktır. Nihayetinde, bu çetin rekabette yalnızca biri galip gelebilecektir.",
+    "cast": [
+      {
+        "id": "c229",
+        "name": "Matthew Law",
+        "character": "Isaiah Stiles",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/matthew-law.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c230",
+        "name": "Y'Lan Noel",
+        "character": "Coltrane Wilder",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/ylan-noel.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c231",
+        "name": "Cleopatra Coleman",
+        "character": "Ebomy Wilder",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/cleopatra-coleman.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c232",
+        "name": "Tre Hale",
+        "character": "Darren Stroman",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/tre-hale.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
