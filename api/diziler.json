@@ -2194,5 +2194,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/sasha-roiz.jpg-thumb-detay.webp"
       }
     ]
+  },
+  {
+    "id": "62",
+    "title": "Presumed Innocent",
+    "genres": ["Gizem", "Dram", "Suç"],
+    "rating": 7.7,
+    "seasons": "1 Sezon",
+    "year": "2024",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/presumed-innocent-2024.jpg-thumb-detay.webp",
+    "description": "Chicago Savcılığı, korkunç bir cinayetin ardından içlerinden birinin baş şüpheli olmasıyla sarsılır. Sanık, bu süreçte ailesini bir arada tutabilmek için büyük bir mücadele vermek zorundadır.",
+    "cast": [
+      {
+        "id": "c242",
+        "name": "Jake Gyllenhaal",
+        "character": "Rusty Sabich",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/jake-gyllenhaal.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c243",
+        "name": "Ruth Negga",
+        "character": "Barbara Sabich",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/ruth-negga.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c244",
+        "name": "Bill Camp",
+        "character": "Raymond Horgan",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/bill-camp.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c245",
+        "name": "O-T Fagbenle",
+        "character": "Nico Della Guardia",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/o-t-fagbenle.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
