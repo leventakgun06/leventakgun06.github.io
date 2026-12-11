@@ -2122,5 +2122,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/cch-pounder.jpg-thumb-detay.webp"
       }
     ]
+  },
+  {
+    "id": "60",
+    "title": "Elementary",
+    "genres": ["Gizem", "Dram", "Suç"],
+    "rating": 7.9,
+    "seasons": "7 Sezon",
+    "year": "2012",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/elementary-2012.jpg-thumb-detay.webp",
+    "description": "ELEMENTARY dizisinde, Jonny Lee Miller'ın canlandırdığı Sherlock Holmes, Londra'daki itibarını kaybettikten sonra Manhattan'a gelir ve burada zengin babasının zoruyla Dr. Joan Watson (Lucy Liu) ile yaşamaya başlar. Watson, eski bir cerrah olarak, Sherlock'un polis danışmanı olarak çalıştığı New York'ta ona eşlik eder. Watson, Sherlock'un karmaşık dünyasında araştırmacı yanını keşfederken, Yüzbaşı Toby Gregson da Sherlock'un yeteneklerinden faydalanmak ister. İkilinin çözmesi gereken birçok zorlu dava vardır.",
+    "cast": [
+      {
+        "id": "c234",
+        "name": "Jonny Lee Miller",
+        "character": "Sherlock Holmes",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/jonny-lee-miller.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c235",
+        "name": "Lucy Liu",
+        "character": "Dr. Joan Watson",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/lucy-liu.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c236",
+        "name": "Jon Michael Hill",
+        "character": "Dt. Marcus Bell",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/jon-michael-hill.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c237",
+        "name": "Aidan Quinn",
+        "character": "Captain Thomas Gregson",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/aidan-quinn.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
