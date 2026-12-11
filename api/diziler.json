@@ -145,7 +145,7 @@
   },
   {
     "id": "5",
-    "title": "The Pasific",
+    "title": "The Pacific",
     "genres": ["Tarihi", "Dram", "Savaş"],
     "rating": 8.3,
     "seasons": "1 Sezon",
@@ -181,7 +181,7 @@
   },
   {
     "id": "6",
-    "title": "Brand of Brothers",
+    "title": "Band of Brothers",
     "genres": ["Aksiyon", "Dram", "Tarihi"],
     "rating": 9.4,
     "seasons": "1 Sezon",
@@ -1362,7 +1362,7 @@
       {
         "id": "c152",
         "name": "Christian Milian",
-        "character": "",
+        "character": "Dt. Maria LaGuerta",
         "image": "https://filmmakinesi.to/uploads/oyuncular/christina-milian.jpg-thumb-detay.webp"
       }
     ]
@@ -1763,7 +1763,7 @@
       }
     ]
   },
-    {
+  {
     "id": "50",
     "title": "The Outsider",
     "genres": ["Korku", "Dram", "Suç"],
@@ -1799,7 +1799,7 @@
       }
     ]
   },
-    {
+  {
     "id": "51",
     "title": "FBI: Most Wanted",
     "genres": ["Aksiyon", "Macera", "Suç"],
@@ -1835,7 +1835,7 @@
       }
     ]
   },
-    {
+  {
     "id": "52",
     "title": "Walker",
     "genres": ["Aksiyon", "Dram", "Suç"],
@@ -1871,7 +1871,7 @@
       }
     ]
   },
-    {
+  {
     "id": "53",
     "title": "Deception",
     "genres": ["Gizem", "Dram", "Suç"],
@@ -1907,7 +1907,7 @@
       }
     ]
   },
-   {
+  {
     "id": "54",
     "title": "Turner & Hooch",
     "genres": ["Komedi", "Dram", "Suç"],
@@ -1943,7 +1943,7 @@
       }
     ]
   },
-    {
+  {
     "id": "55",
     "title": "Take Two",
     "genres": ["Komedi", "Dram", "Suç"],
@@ -2058,7 +2058,7 @@
     "rating": 6.1,
     "seasons": "1 Sezon",
     "year": "2026",
-    "poster": "https://filmmakinesi.to/uploads/postlar/afis/nemesis-2026.jpg-thumb-detay.webp",
+    "poster": "",
     "description": "Los Angeles'ın yeraltı dünyasının nabzını tutan, azılı bir hırsız çetesinin lideri, şehri saran bir dizi ustaca soygunla emniyet güçlerini adeta alaya almaktadır. Bu cüretkâr eylemlerin peşine düşen, görevine tutkuyla bağlı ve amansız bir dedektif, hırsızın her adımını titizlikle takip ederek onu köşeye sıkıştırmaya yemin eder. Zekice planlanmış stratejiler ve nefes kesen kovalamacalarla dolu bu kedi-fare oyununda, iki usta zihin karşı karşıya gelirken, Los Angeles sokakları amansız bir mücadeleye sahne olacaktır. Nihayetinde, bu çetin rekabette yalnızca biri galip gelebilecektir.",
     "cast": [
       {
@@ -2098,25 +2098,25 @@
     "description": "Hukukun çetin yollarında başarıyla yürüyen, evlilikleriyle de adeta örnek teşkil eden bir çiftin, geçmişin gölgeleriyle sınanışı dramatik bir dönemeçle başlıyor. Yıllar önce adaletin pençesine teslim ettikleri azılı bir katilin demir parmaklıklar arasından sıyrılışı, sanılanın aksine bitmemiş bir hesabın başlangıcıdır. Şimdi, kariyerlerinin zirvesinde, huzurlu bir yaşam süren bu iki avukat, adaletin yeniden tecelli etmesi için değil, hayatta kalmak için mücadele etmek zorunda kalacakları amansız bir fırtınanın eşiğindedir.",
     "cast": [
       {
-        "id": "c230",
+        "id": "c233",
         "name": "Javier Bardem",
         "character": "Max Cady",
         "image": "https://filmmakinesi.to/uploads/oyuncular/javier-bardem.jpg-thumb-detay.webp"
       },
       {
-        "id": "c231",
+        "id": "c234",
         "name": "Amy Adams",
         "character": "Anna Bowden",
         "image": "https://filmmakinesi.to/uploads/oyuncular/amy-adams.jpg-thumb-detay.webp"
       },
       {
-        "id": "c232",
+        "id": "c235",
         "name": "Patrick Wilson",
         "character": "Tom Bowden",
         "image": "https://filmmakinesi.to/uploads/oyuncular/patrick-wilson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c233",
+        "id": "c236",
         "name": "CCH Pounder",
         "character": "Noa Toussaint",
         "image": "https://filmmakinesi.to/uploads/oyuncular/cch-pounder.jpg-thumb-detay.webp"
@@ -2134,25 +2134,25 @@
     "description": "ELEMENTARY dizisinde, Jonny Lee Miller'ın canlandırdığı Sherlock Holmes, Londra'daki itibarını kaybettikten sonra Manhattan'a gelir ve burada zengin babasının zoruyla Dr. Joan Watson (Lucy Liu) ile yaşamaya başlar. Watson, eski bir cerrah olarak, Sherlock'un polis danışmanı olarak çalıştığı New York'ta ona eşlik eder. Watson, Sherlock'un karmaşık dünyasında araştırmacı yanını keşfederken, Yüzbaşı Toby Gregson da Sherlock'un yeteneklerinden faydalanmak ister. İkilinin çözmesi gereken birçok zorlu dava vardır.",
     "cast": [
       {
-        "id": "c234",
+        "id": "c237",
         "name": "Jonny Lee Miller",
         "character": "Sherlock Holmes",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jonny-lee-miller.jpg-thumb-detay.webp"
       },
       {
-        "id": "c235",
+        "id": "c238",
         "name": "Lucy Liu",
         "character": "Dr. Joan Watson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lucy-liu.jpg-thumb-detay.webp"
       },
       {
-        "id": "c236",
+        "id": "c239",
         "name": "Jon Michael Hill",
         "character": "Dt. Marcus Bell",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jon-michael-hill.jpg-thumb-detay.webp"
       },
       {
-        "id": "c237",
+        "id": "c240",
         "name": "Aidan Quinn",
         "character": "Captain Thomas Gregson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/aidan-quinn.jpg-thumb-detay.webp"
@@ -2170,25 +2170,25 @@
     "description": "Polis dedektifi Nick Burkhardt, Portland, Oregon'da cinayet masasında çalışırken, hayatının en büyük sırrıyla karşılaşır. Nick, bir gün insanüstü olaylar görmeye başladığında, bu durumun sıradan bir halüsinasyon olmadığını anlar. Hasta teyzesi Marie'nin ziyaretiyle birlikte, Nick, \"Grimm\" olarak bilinen ve dünyayı doğaüstü yaratıklardan korumak için nesiller boyu savaşan bir avcı soyundan geldiğini öğrenir. Bu keşif, Nick'in hem kişisel hem de profesyonel yaşamını kökten değiştirir ve onu, insanlığa yönelik tehditlerle dolu yeni bir dünyaya adım atmaya zorlar. Artık Nick, hem bir dedektif hem de bir Grimm olarak ailesinin mirasını taşımak zorundadır.",
     "cast": [
       {
-        "id": "c238",
+        "id": "c241",
         "name": "David Giuntoli",
         "character": "Nick Burkhart",
         "image": "https://filmmakinesi.to/uploads/oyuncular/david-giuntoli.jpg-thumb-detay.webp"
       },
       {
-        "id": "c239",
+        "id": "c242",
         "name": "Silas Weir Mitchell",
         "character": "Monroe",
         "image": "https://filmmakinesi.to/uploads/oyuncular/silas-weir-mitchell.jpg-thumb-detay.webp"
       },
       {
-        "id": "c240",
+        "id": "c243",
         "name": "Russell Hornsby",
         "character": "Hank Griffin",
         "image": "https://filmmakinesi.to/uploads/oyuncular/russell-hornsby.jpg-thumb-detay.webp"
       },
       {
-        "id": "c241",
+        "id": "c244",
         "name": "Sasha Roiz",
         "character": "Captain Sean Renard",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sasha-roiz.jpg-thumb-detay.webp"
@@ -2206,25 +2206,25 @@
     "description": "Chicago Savcılığı, korkunç bir cinayetin ardından içlerinden birinin baş şüpheli olmasıyla sarsılır. Sanık, bu süreçte ailesini bir arada tutabilmek için büyük bir mücadele vermek zorundadır.",
     "cast": [
       {
-        "id": "c242",
+        "id": "c245",
         "name": "Jake Gyllenhaal",
         "character": "Rusty Sabich",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jake-gyllenhaal.jpg-thumb-detay.webp"
       },
       {
-        "id": "c243",
+        "id": "c246",
         "name": "Ruth Negga",
         "character": "Barbara Sabich",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ruth-negga.jpg-thumb-detay.webp"
       },
       {
-        "id": "c244",
+        "id": "c247",
         "name": "Bill Camp",
         "character": "Raymond Horgan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/bill-camp.jpg-thumb-detay.webp"
       },
       {
-        "id": "c245",
+        "id": "c248",
         "name": "O-T Fagbenle",
         "character": "Nico Della Guardia",
         "image": "https://filmmakinesi.to/uploads/oyuncular/o-t-fagbenle.jpg-thumb-detay.webp"
