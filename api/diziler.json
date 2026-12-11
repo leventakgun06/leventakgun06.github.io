@@ -2086,5 +2086,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/tre-hale.jpg-thumb-detay.webp"
       }
     ]
+  },
+  {
+    "id": "59",
+    "title": "Cape Fear",
+    "genres": ["Gerilim", "Dram", "Suç"],
+    "rating": 6.7,
+    "seasons": "1 Sezon",
+    "year": "2026",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/cape-fear-2026.jpg-thumb-detay.webp",
+    "description": "Hukukun çetin yollarında başarıyla yürüyen, evlilikleriyle de adeta örnek teşkil eden bir çiftin, geçmişin gölgeleriyle sınanışı dramatik bir dönemeçle başlıyor. Yıllar önce adaletin pençesine teslim ettikleri azılı bir katilin demir parmaklıklar arasından sıyrılışı, sanılanın aksine bitmemiş bir hesabın başlangıcıdır. Şimdi, kariyerlerinin zirvesinde, huzurlu bir yaşam süren bu iki avukat, adaletin yeniden tecelli etmesi için değil, hayatta kalmak için mücadele etmek zorunda kalacakları amansız bir fırtınanın eşiğindedir.",
+    "cast": [
+      {
+        "id": "c230",
+        "name": "Javier Bardem",
+        "character": "Max Cady",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/javier-bardem.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c231",
+        "name": "Amy Adams",
+        "character": "Anna Bowden",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/amy-adams.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c232",
+        "name": "Patrick Wilson",
+        "character": "Tom Bowden",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/patrick-wilson.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c233",
+        "name": "CCH Pounder",
+        "character": "Noa Toussaint",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/cch-pounder.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
