@@ -2158,5 +2158,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/aidan-quinn.jpg-thumb-detay.webp"
       }
     ]
+  },
+  {
+    "id": "61",
+    "title": "Grimm",
+    "genres": ["Fantastik", "Dram", "Suç"],
+    "rating": 7.9,
+    "seasons": "6 Sezon",
+    "year": "2011",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/grimm-2011.jpg-thumb-detay.webp",
+    "description": "Polis dedektifi Nick Burkhardt, Portland, Oregon'da cinayet masasında çalışırken, hayatının en büyük sırrıyla karşılaşır. Nick, bir gün insanüstü olaylar görmeye başladığında, bu durumun sıradan bir halüsinasyon olmadığını anlar. Hasta teyzesi Marie'nin ziyaretiyle birlikte, Nick, "Grimm" olarak bilinen ve dünyayı doğaüstü yaratıklardan korumak için nesiller boyu savaşan bir avcı soyundan geldiğini öğrenir. Bu keşif, Nick'in hem kişisel hem de profesyonel yaşamını kökten değiştirir ve onu, insanlığa yönelik tehditlerle dolu yeni bir dünyaya adım atmaya zorlar. Artık Nick, hem bir dedektif hem de bir Grimm olarak ailesinin mirasını taşımak zorundadır.",
+    "cast": [
+      {
+        "id": "c238",
+        "name": "David Giuntoli",
+        "character": "Nick Burkhart",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/david-giuntoli.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c239",
+        "name": "Silas Weir Mitchell",
+        "character": "Monroe",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/silas-weir-mitchell.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c240",
+        "name": "Russell Hornsby",
+        "character": "Hank Griffin",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/russell-hornsby.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c241",
+        "name": "Sasha Roiz",
+        "character": "Captain Sean Renard",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/sasha-roiz.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
