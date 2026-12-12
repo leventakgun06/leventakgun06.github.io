@@ -2230,5 +2230,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/o-t-fagbenle.jpg-thumb-detay.webp"
       }
     ]
+  },
+  {
+    "id": "63",
+    "title": "The Rainmaker",
+    "genres": ["Gerilim", "Dram", "Suç"],
+    "rating": 7.2,
+    "seasons": "2 Sezon",
+    "year": "2025",
+    "poster": "https://filmmakinesi.to/uploads/postlar/afis/the-rainmaker-2025.jpg-thumb-detay.webp",
+    "description": "Hukuk fakültesinden yeni mezun olan idealist Rudy Baylor, mesleğe adım atar atmaz kendini sektörün acımasız gerçekleriyle yüz yüze bulur. Kanunların zengini koruduğu bir düzende, kanser hastası genç bir adamın hakkını savunmak için dev bir sigorta şirketine karşı hayatının mücadelesine girişir. Deneyimsizliğine rağmen, arkasına aldığı tecrübeli ama şaibeli bir büro çalışanıyla birlikte devasa bir hukuk firmasını karşısına alır. Adalet arayışıyla başlayan bu dava, kısa sürede sistemin yozlaşmış çarklarına karşı verilmiş tehlikeli bir varoluş savaşına dönüşecektir.",
+    "cast": [
+      {
+        "id": "c249",
+        "name": "Milo Callaghan",
+        "character": "Rudy Baylor",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/milo-callaghan.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c250",
+        "name": "Lana Parrilla",
+        "character": "Jocelyn Stone",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/lana-parrilla.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c251",
+        "name": "Madison Iseman",
+        "character": "Sarah Plankmore",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/madison-iseman.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c252",
+        "name": "P.J. Byrne",
+        "character": "Deck Shifflet",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/pj-byrne.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
