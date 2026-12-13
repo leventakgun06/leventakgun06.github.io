@@ -2266,5 +2266,41 @@
         "image": "https://filmmakinesi.to/uploads/oyuncular/pj-byrne.jpg-thumb-detay.webp"
       }
     ]
+  },
+  {
+    "id": "64",
+    "title": "Untamed",
+    "genres": ["Gizem", "Dram", "Suç"],
+    "rating": 7.1,
+    "seasons": "1 Sezon",
+    "year": "2025",
+    "poster": "https://www.themoviedb.org/t/p/w1280/tclYY8RGieQwkJXDxZGf505Zybr.jpg",
+    "description": "\"Untamed\", geniş ve sınırsız vahşi doğada, insan yasalarını uygulamaya çalışan Ulusal Parklar Servisi'nin özel ajanı Kyle Turner'ın hikayesini anlatıyor. Turner, doğanın kendi kurallarıyla hüküm sürdüğü bu zorlu ortamda, adaleti sağlamak için mücadele ederken, hem doğanın güçleriyle hem de insan kaynaklı tehditlerle yüzleşmek zorundadır. Film, doğa ve insan arasındaki çatışmayı çarpıcı bir şekilde gözler önüne seriyor.",
+    "cast": [
+      {
+        "id": "c253",
+        "name": "Eric Bana",
+        "character": "Kyle Turner",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/eric-bana.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c254",
+        "name": "Sam Neil",
+        "character": "Paul Souter",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/sam-neill.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c255",
+        "name": "Rosemarie DeWitt",
+        "character": "Jill Bodwin",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/rosemarie-dewitt.jpg-thumb-detay.webp"
+      },
+      {
+        "id": "c256",
+        "name": "Lily Santiago",
+        "character": "Naya Vasquez",
+        "image": "https://filmmakinesi.to/uploads/oyuncular/lily-santiago.jpg-thumb-detay.webp"
+      }
+    ]
   }
 ]
