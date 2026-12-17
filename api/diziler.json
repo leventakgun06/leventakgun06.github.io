@@ -2338,5 +2338,41 @@
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/5jalFEkEpbNxjc3HMsEYT0vQxSr.jpg"
       }
     ]
+  },
+  {
+    "id": "66",
+    "title": "The Perfect Couple",
+    "genres": ["Gizem", "Dram", "Suç"],
+    "rating": 6.5,
+    "seasons": "1 Sezon",
+    "year": "2024",
+    "poster": "https://www.themoviedb.org/t/p/w1280/weyR73iYr1lWg17Q2r4sc7aEr2p.jpg",
+    "description": "Elin Hilderbrand’ın 2018 tarihli ve New York Times Çok Satanlar Listesi'ne giren romanından uyarlanan \"The Perfect Couple\", Nantucket’ın en zengin ailelerinden birine gelin giden Amelia Sacks’ın hikayesini anlatıyor. Ünlü bir roman yazarı olan ve damadın annesi Greer Garrison Winbury, sosyetenin dillere destan düğünü için hiçbir masraftan kaçınmaz. Ancak, sahilde bir cesedin bulunmasıyla, herkesin şampanya dolu hayalleri hızla karanlık bir şüpheye dönüşür. Sırlar açığa çıktıkça, Greer’in romanlarından fırlamış gibi hissettiren bir polis soruşturması başlar ve bir anda herkes şüpheli konumuna düşer.",
+    "cast": [
+      {
+        "id": "c261",
+        "name": "Nicole Kidman",
+        "character": "Greer Garrison",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/4KSQDodyBtTDMaREYgMdWD1LbH1.jpg"
+      },
+      {
+        "id": "c262",
+        "name": "Eve Hewson",
+        "character": "Amelia Sacks",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/1OlMfQrXEujIPTBUWt3AM0J0hJa.jpg"
+      },
+      {
+        "id": "c263",
+        "name": "Liew Schreiber",
+        "character": "Tag Winbury",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/26G7QjSb5ZazgWb9XB2X6SwcILQ.jpg"
+      },
+      {
+        "id": "c264",
+        "name": "Billy Howle",
+        "character": "Benji Winbury",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/oThU8PRDz0YvsINvN6YD2qAoKy3.jpg"
+      }
+    ]
   }
 ]
