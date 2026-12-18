@@ -2374,5 +2374,41 @@
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/oThU8PRDz0YvsINvN6YD2qAoKy3.jpg"
       }
     ]
+  },
+  {
+    "id": "67",
+    "title": "",
+    "genres": ["Gerilim", "Dram", "Suç"],
+    "rating": 6.3,
+    "seasons": "1 Sezon",
+    "year": "2024",
+    "poster": "https://www.themoviedb.org/t/p/w1280/iV1YDLXuJHwhxF85zwaTxXyrzN6.jpg",
+    "description": "Gray Parish, geçmişinde suç dolu bir yaşamı geride bırakmış ve ailesine bağlı bir babadır. Ancak, oğlunun acımasızca öldürülmesi, onu eski alışkanlıklarına geri döndürür. Bu trajedi, Gray'in intikam arayışına sürüklenmesine neden olur ve bu süreç, olaylara karışan herkes için tehlikeli sonuçlar doğurur.",
+    "cast": [
+      {
+        "id": "c265",
+        "name": "Giancarlo Esposito",
+        "character": "Gracian Parish",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
+      },
+      {
+        "id": "c266",
+        "name": "Zackary Momoh",
+        "character": "Shepherd Tongai",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/8dKgzZvLUs29RTaEX9xuReQeJeP.jpg"
+      },
+      {
+        "id": "c267",
+        "name": "Paula Malcomson",
+        "character": "Rose Parish",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/khHIFNOhMUBICBgimAIHvADqCcp.jpg"
+      },
+      {
+        "id": "c268",
+        "name": "Skeet Ulrich",
+        "character": "Colin Broussard",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/moyTBJUTl82PaAhm8aHGwlvKr7r.jpg"
+      }
+    ]
   }
 ]
