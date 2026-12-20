@@ -35037,5 +35037,41 @@
         "image": ""
       }
     ]
+  },
+  {
+    "id": "948",
+    "title": "Doctor X: Mafia in White",
+    "genres": ["Gizem", "Dram", "Tıbbi"],
+    "rating": 8.4,
+    "seasons": "Bölüm: 12",
+    "year": "2026",
+    "poster": "https://i.mydramalist.com/PeXop0_4f.jpg",
+    "description": "Gye Su Jeong, dahi bir cerrahtır. Jang Hui Suk’un doktor yerleştirme ajansı aracılığıyla, Guseo Üniversitesi Hastanesi’ndeki cerrah açığını doldurmak üzere buraya atanır. Cerrahi becerileriyle yeteneğini kanıtlarken, tıp alanındaki saçmalıkları da gün yüzüne çıkarır. Bu süreçte, Guseo Üniversitesi Hastanesi’nin direktörü Bu Seung Gwon ve stajyer doktor Park Tae Gyeong ile yolları kesişir.",
+    "cast": [
+      {
+        "id": "c1",
+        "name": "Kim Ji Won",
+        "character": "Gye Su Jeong",
+        "image": "https://i.mydramalist.com/KpY0kR_5s.jpg"
+      },
+      {
+        "id": "c2",
+        "name": "Lee Jung Eun",
+        "character": "Jang Hui Suk",
+        "image": "https://i.mydramalist.com/3on8rD_5s.jpg"
+      },
+      {
+        "id": "c3",
+        "name": "Son Hyun Joo",
+        "character": "Bu Seung Gwon",
+        "image": "https://i.mydramalist.com/5vJnlB_5s.jpg"
+      },
+      {
+        "id": "c4",
+        "name": "Kim Woo Seok",
+        "character": "Park Tae Gyeong",
+        "image": "https://i.mydramalist.com/KpoNv4_5s.jpg"
+      }
+    ]
   }
 ]
