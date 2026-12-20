@@ -2,7 +2,11 @@
   {
     "id": "1",
     "title": "We Were the Lucky Ones",
-    "genres": ["Savaş", "Dram", "Tarihi"],
+    "genres": [
+      "Savaş",
+      "Dram",
+      "Tarihi"
+    ],
     "rating": 7.7,
     "seasons": "1 Sezon",
     "year": "2024",
@@ -38,7 +42,11 @@
   {
     "id": "2",
     "title": "Castle",
-    "genres": ["Komedi", "Dram", "Suç"],
+    "genres": [
+      "Komedi",
+      "Dram",
+      "Suç"
+    ],
     "rating": 8.1,
     "seasons": "8 Sezon",
     "year": "2009",
@@ -46,25 +54,25 @@
     "description": "Ünlü yazar Richard Castle, kitaplarındaki cinayetlerin gerçek hayatta işlenmeye başlamasıyla polisle iş birliği yapar. Cinayet soruşturması sırasında çekici ve zeki Detektif Kate Beckett ile tanışır. Castle, Beckett'tan etkilenir ve yeni romanının başkahramanını ona benzetmek ister. Amirlerin kararıyla Castle, Beckett'ın yanına ortak olarak atanır ve macera dolu bir iş birliği başlar. İkili, suçları çözerken aralarındaki dinamik de giderek derinleşir ve karmaşık bir hal alır.",
     "cast": [
       {
-        "id": "c5",
+        "id": "c1",
         "name": "Nathan Fillion",
         "character": "Richard Castle",
         "image": "https://filmmakinesi.to/uploads/oyuncular/nathan-fillion.jpg-thumb-detay.webp"
       },
       {
-        "id": "c6",
+        "id": "c2",
         "name": "Stana Katic",
         "character": "Kate Beckett",
         "image": "https://filmmakinesi.to/uploads/oyuncular/stana-katic.jpg-thumb-detay.webp"
       },
       {
-        "id": "c7",
+        "id": "c3",
         "name": "Molly C. Quinn",
         "character": "Alexis Castle",
         "image": "https://filmmakinesi.to/uploads/oyuncular/molly-c-quinn.jpg-thumb-detay.webp"
       },
       {
-        "id": "c8",
+        "id": "c4",
         "name": "Jon Huertas",
         "character": "Javier Esposito",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jon-huertas.jpg-thumb-detay.webp"
@@ -74,7 +82,11 @@
   {
     "id": "3",
     "title": "The Mentalist",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 8.2,
     "seasons": "7 Sezon",
     "year": "2008",
@@ -82,25 +94,25 @@
     "description": "Patrick Jane, geçmişte kendini medyum gibi gösterip insanları kandırarak para kazanan bir dolandırıcıdır. Bir televizyon programında, o dönemin meşhur seri katili Red John hakkında küçümseyici sözler sarf eder. Ancak bu düşüncesizce davranışının bedelini, eşi ve kızının Red John tarafından öldürülmesiyle ağır bir şekilde öder. Bu trajik olayın ardından, Jane umutsuzca eşi ve kızının cinayetini araştırmak için Kaliforniya Araştırma Bürosu'na (CBI) başvurur. Keskin gözlem yetenekleriyle bir vakayı çözdükten sonra, Jane CBI bünyesine danışman olarak katılır. CBI Ajanı Teresa Lisbon ve ekibiyle birlikte cinayet vakalarını çözmeye çalışırken, aklında tek bir hedef vardır: Red John'u bulup öldürmek.",
     "cast": [
       {
-        "id": "c9",
+        "id": "c1",
         "name": "Simon Baker",
         "character": "Patrick Jane",
         "image": "https://filmmakinesi.to/uploads/oyuncular/simon-baker.jpg-thumb-detay.webp"
       },
       {
-        "id": "c10",
+        "id": "c2",
         "name": "Robin Tunney",
         "character": "Teresa Lisbon",
         "image": "https://filmmakinesi.to/uploads/oyuncular/robin-tunney.jpg-thumb-detay.webp"
       },
       {
-        "id": "c11",
+        "id": "c3",
         "name": "Tim Kang",
         "character": "Kimball Cho",
         "image": "https://filmmakinesi.to/uploads/oyuncular/tim-kang.jpg-thumb-detay.webp"
       },
       {
-        "id": "c12",
+        "id": "c4",
         "name": "Owain Yeoman",
         "character": "Wayne Rigsby",
         "image": "https://filmmakinesi.to/uploads/oyuncular/owain-yeoman.jpg-thumb-detay.webp"
@@ -110,7 +122,11 @@
   {
     "id": "4",
     "title": "Reacher",
-    "genres": ["Aksiyon", "Dram", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Suç"
+    ],
     "rating": 8.0,
     "seasons": "4 Sezon",
     "year": "2022",
@@ -118,25 +134,25 @@
     "description": "Lee Child’ın Jack Reacher serisinin ilk kitabı \"Killing Floor\"dan uyarlanan ve Nick Santora tarafından televizyona aktarılan Reacher, emekli askeri polis müfettişi Jack Reacher’ın sivil hayata adım atışını anlatıyor. Ülkeyi baştan başa dolaşarak bir zamanlar hizmet ettiği Amerika’yı yeniden tanımak isteyen Reacher, Georgia'daki Margrave kasabasına vardığında, uzun yıllardır yaşanmayan bir cinayetle sarsılan bu küçük topluluğun içine düşer. Görgü tanıklarının onu olay yerinde gördüğünü söylemeleri üzerine kendisini hapiste bulan Reacher, masumiyetini ispatlamak için uğraşırken, kasabanın derinlerinde gizlenen bir komployu gün yüzüne çıkarmaya başlar.",
     "cast": [
       {
-        "id": "c13",
+        "id": "c1",
         "name": "Alan Ritchson",
         "character": "Jack Reacher",
         "image": "https://filmmakinesi.to/uploads/oyuncular/alan-ritchson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c14",
+        "id": "c2",
         "name": "Maria Sten",
         "character": "Frances Neagley",
         "image": "https://filmmakinesi.to/uploads/oyuncular/maria-sten.jpg-thumb-detay.webp"
       },
       {
-        "id": "c15",
+        "id": "c3",
         "name": "Malcolm Goodwin",
         "character": "Oscar Finlay",
         "image": "https://filmmakinesi.to/uploads/oyuncular/malcolm-goodwin.jpg-thumb-detay.webp"
       },
       {
-        "id": "c16",
+        "id": "c4",
         "name": "Willa Fitzgerald",
         "character": "Roscoe Conklin",
         "image": "https://filmmakinesi.to/uploads/oyuncular/willa-fitzgerald.jpg-thumb-detay.webp"
@@ -146,7 +162,11 @@
   {
     "id": "5",
     "title": "The Pacific",
-    "genres": ["Tarihi", "Dram", "Savaş"],
+    "genres": [
+      "Tarihi",
+      "Dram",
+      "Savaş"
+    ],
     "rating": 8.3,
     "seasons": "1 Sezon",
     "year": "2010",
@@ -154,25 +174,25 @@
     "description": "Pasifik Cephesi HBO kanalında yayınlanan bir savaş drama dizisidir. 200 milyon dolarlık devasa bütçesi ve Steven Spielberg, Tom Hanks, Gary Goetzmen gibi yapımcılarıyla son yılların en büyük televizyon yapımlarından biri olmuştur.",
     "cast": [
       {
-        "id": "c17",
+        "id": "c1",
         "name": "James Badge Dale",
         "character": "PFC Robert Leckie",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/lnm8Jm11btONDU7dzPk9liuMibk.jpg"
       },
       {
-        "id": "c18",
+        "id": "c2",
         "name": "John Seda",
         "character": "Sgt. John Basilone",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/4Wwgtvieu2j4f6AHqUMgnDFufa5.jpg"
       },
       {
-        "id": "c19",
+        "id": "c3",
         "name": "Joseph Mazzello",
         "character": "PFC Eugene Sledge",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/44gsv7TlXOOKDGg5aRtqxZjM9ae.jpg"
       },
       {
-        "id": "c20",
+        "id": "c4",
         "name": "Ashton Holmes",
         "character": "PFC Sidney Philips",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/lJlIrsFSPilYbd4jIVa2hiCphP7.jpg"
@@ -182,7 +202,11 @@
   {
     "id": "6",
     "title": "Band of Brothers",
-    "genres": ["Aksiyon", "Dram", "Tarihi"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Tarihi"
+    ],
     "rating": 9.4,
     "seasons": "1 Sezon",
     "year": "2001",
@@ -190,25 +214,25 @@
     "description": "\"Kardeşler Takımı\" Stephen Ambrose'un aynı isimli kitabından uyarlanan, II. Dünya Savaşı'nı konu alan 10 bölümlük etkileyici bir televizyon dizisidir. Steven Spielberg ve Tom Hanks'in ortak yapımcılığını üstlendiği bu 2001 yapımı dizi, hala dünya genelinde birçok televizyon kanalında izleyiciyle buluşmaya devam etmektedir. Dizi, Amerikan ordusunun 101. Hava Tümeni'ne bağlı 506. Alay'ın Easy Bölüğü askerlerinin savaştaki deneyimlerini anlatır. Hikaye, askerlerin Georgia'daki Toccoa kampında aldıkları temel eğitimle başlar ve ardından Normandiya Çıkarması, Market Garden Harekâtı ve Bastogne Savaşı gibi önemli savaş olaylarına odaklanır. Olaylar, Stephen Ambrose'un Easy Bölüğü'nden hayatta kalan askerlerle yaptığı röportajlar ve bu askerlerin savaş sonrasında yazdıkları kitaplardan derlenerek kurgulanmıştır. Dizi, savaşın zorlukları ve askerlerin dayanışması üzerine etkileyici bir anlatım sunar.",
     "cast": [
       {
-        "id": "c21",
+        "id": "c1",
         "name": "Damian Lewis",
         "character": "Richard D. Winters",
         "image": "https://filmmakinesi.to/uploads/oyuncular/damian-lewis.jpg-thumb-detay.webp"
       },
       {
-        "id": "c22",
+        "id": "c2",
         "name": "Donnie Wahlberg",
         "character": "C. Carwood Lipton",
         "image": "https://filmmakinesi.to/uploads/oyuncular/donnie-wahlberg.jpg-thumb-detay.webp"
       },
       {
-        "id": "c23",
+        "id": "c3",
         "name": "Ron Livingston",
         "character": "Levis Nixon",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ron-livingston.jpg-thumb-detay.webp"
       },
       {
-        "id": "c24",
+        "id": "c4",
         "name": "Matthew Leitch",
         "character": "Floyd M. (Tab) Talbert",
         "image": "https://filmmakinesi.to/uploads/oyuncular/matthew-settle.jpg-thumb-detay.webp"
@@ -218,7 +242,11 @@
   {
     "id": "7",
     "title": "All the Light We Cannot See",
-    "genres": ["Dram", "Savaş", "Tarihi"],
+    "genres": [
+      "Dram",
+      "Savaş",
+      "Tarihi"
+    ],
     "rating": 7.5,
     "seasons": "1 Sezon",
     "year": "2023",
@@ -226,25 +254,25 @@
     "description": "\"All the Light We Cannot See\", görme engelli genç Fransız Marie-Laure ile Alman askeri Werner'in kesişen yaşamlarını anlatıyor. Marie-Laure, Paris'te, babasının çalıştığı müzenin yakınında büyümüştür. Nazilerin Fransa’yı işgali sırasında, babasıyla birlikte Paris’ten kaçarlar. Werner ise yetimhanede büyümüş, radyo konusunda kendi kendini yetiştirmiş bir Alman gencidir ve bu yeteneği sayesinde orduya katılır. Fransız Direnişi'ni alt etmek için görevlendirilen Werner'in yolu, savaşın yıkımı altında hayatta kalmaya çalışan Marie-Laure ile işgal altındaki Fransa’da kesişir. İkili, kaosun ortasında insanlığın ve umudun anlamını yeniden keşfeder.",
     "cast": [
       {
-        "id": "c25",
+        "id": "c1",
         "name": "Aria Mia Loberti",
         "character": "Marie-Laure",
         "image": "https://filmmakinesi.to/uploads/oyuncular/aria-mia-loberti.jpg-thumb-detay.webp"
       },
       {
-        "id": "c26",
+        "id": "c2",
         "name": "Louis Hofmann",
         "character": "Werner",
         "image": "https://filmmakinesi.to/uploads/oyuncular/louis-hofmann.jpg-thumb-detay.webp"
       },
       {
-        "id": "c27",
+        "id": "c3",
         "name": "Lars Eidinger",
         "character": "Commander von Rumpel",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lars-eidinger.jpg-thumb-detay.webp"
       },
       {
-        "id": "c28",
+        "id": "c4",
         "name": "Hugh Laurie",
         "character": "Etienne LeBlanc",
         "image": "https://filmmakinesi.to/uploads/oyuncular/hugh-laurie.jpg-thumb-detay.webp"
@@ -254,7 +282,11 @@
   {
     "id": "8",
     "title": "Catch-22",
-    "genres": ["Komedi", "Dram", "Aksiyon"],
+    "genres": [
+      "Komedi",
+      "Dram",
+      "Aksiyon"
+    ],
     "rating": 7.7,
     "seasons": "1 Sezon",
     "year": "2019",
@@ -262,25 +294,25 @@
     "description": "Catch-22, ABD Hava Kuvvetleri'nde pilot olarak görev yapan John Yossarian'ın hikayesini anlatıyor. Yossarian, içinde bulunduğu sistemden memnun değildir ve sürekli olarak tanımadığı kişilerin hedefi olmaktan rahatsızlık duyar. Ayrıca, pilotluk mesleğiyle ilgili mantıksız bir kuraldan dolayı huzursuzdur. Bu nedenle, mevcut durumunu değiştirmek ve farklı bir pozisyona geçmek için çaba sarf eder. Film, Yossarian'ın bu çabalarını ve karşılaştığı zorlukları gözler önüne seriyor.",
     "cast": [
       {
-        "id": "c29",
+        "id": "c1",
         "name": "Christopher Abbott",
         "character": "Yossarian",
         "image": "https://filmmakinesi.to/uploads/oyuncular/christopher-abbott.jpg-thumb-detay.webp"
       },
       {
-        "id": "c30",
+        "id": "c2",
         "name": "Kyle Chandler",
         "character": "Colonel Cathcart",
         "image": "https://filmmakinesi.to/uploads/oyuncular/kyle-chandler.jpg-thumb-detay.webp"
       },
       {
-        "id": "c31",
+        "id": "c3",
         "name": "Daniel David Stewart",
         "character": "Milo",
         "image": "https://filmmakinesi.to/uploads/oyuncular/daniel-david-stewart.jpg-thumb-detay.webp"
       },
       {
-        "id": "c32",
+        "id": "c4",
         "name": "Tessa Ferrer",
         "character": "Nurse Duckett",
         "image": "https://filmmakinesi.to/uploads/oyuncular/tessa-ferrer.jpg-thumb-detay.webp"
@@ -290,7 +322,11 @@
   {
     "id": "9",
     "title": "Harry Hole",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.6,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -298,25 +334,25 @@
     "description": "Norveç'in karanlık dehlizlerinde, dehası kadar sorunlarıyla da bilinen Dedektif Harry Hole, soğuk bir seri katilin izini sürerken, kendi teşkilatının yozlaşmış yüzü Komiser Tom Waaler ile amansız bir mücadeleye girişir. Adalet arayışında etik sınırları zorlayan Hole, her adımda kendi şeytanlarıyla yüzleşirken, şehrin derinliklerinde saklı sırları gün yüzüne çıkarmaya kararlıdır. Bu çarpık dünyada, doğru ile yanlış arasındaki çizgi giderek bulanıklaşmaktadır.",
     "cast": [
       {
-        "id": "c33",
+        "id": "c1",
         "name": "Tobias Santelmann",
         "character": "Harry Hole",
         "image": "https://filmmakinesi.to/uploads/oyuncular/tobias-santelmann.jpg-thumb-detay.webp"
       },
       {
-        "id": "c34",
+        "id": "c2",
         "name": "Joseph Kinnaman",
         "character": "Tom Waaler",
         "image": "https://filmmakinesi.to/uploads/oyuncular/joel-kinnaman.jpg-thumb-detay.webp"
       },
       {
-        "id": "c35",
+        "id": "c3",
         "name": "Pia Tjelta",
         "character": "Rakel Fauke",
         "image": "https://filmmakinesi.to/uploads/oyuncular/pia-tjelta.jpg-thumb-detay.webp"
       },
       {
-        "id": "c36",
+        "id": "c4",
         "name": "Ellen Helinder",
         "character": "Beate Lønn",
         "image": "https://c3687.eu-central-1.linodeobjects.com/2022/11/ellen1.jpg"
@@ -326,7 +362,11 @@
   {
     "id": "10",
     "title": "56 Days",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.7,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -334,25 +374,25 @@
     "description": "Lüks bir dairede kimliği belirsiz bir ceset bulununca, Dedektifler Lee Reardon ve Karl Connolly, Oliver Kennedy ve sevgilisi Ciara Wyse'ın geçmiş 56 günü kapsayan tehlikeli ilişkilerini mercek altına alırlar. Bu gerilim dolu hikayede, Dove Cameron, Avan Jogia, Karla Souza ve Dorian Missick başrolleri paylaşıyor. Geçmişin sırları ve aşkın karanlık yüzü, izleyiciyi soluksuz bir yolculuğa çıkarıyor.",
     "cast": [
       {
-        "id": "c37",
+        "id": "c1",
         "name": "Dove Cameron",
         "character": "Ciara Wyse",
         "image": "https://filmmakinesi.to/uploads/oyuncular/dove-cameron.jpg-thumb-detay.webp"
       },
       {
-        "id": "c38",
+        "id": "c2",
         "name": "Avan Jogia",
         "character": "Oliver Kennedy",
         "image": "https://filmmakinesi.to/uploads/oyuncular/avan-jogia.jpg-thumb-detay.webp"
       },
       {
-        "id": "c39",
+        "id": "c3",
         "name": "Dorian Missick",
         "character": "Karl Connolly",
         "image": "https://filmmakinesi.to/uploads/oyuncular/dorian-missick.jpg-thumb-detay.webp"
       },
       {
-        "id": "c40",
+        "id": "c4",
         "name": "Karla Souza",
         "character": "Lee Reardon",
         "image": "https://filmmakinesi.to/uploads/oyuncular/karla-souza.jpg-thumb-detay.webp"
@@ -362,7 +402,11 @@
   {
     "id": "11",
     "title": "Steal",
-    "genres": ["Gerilim", "Dram", "Suç"],
+    "genres": [
+      "Gerilim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.0,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -370,25 +414,25 @@
     "description": "Lochmill Capital'ın sıradan bir günü, silahlı soyguncuların aniden içeri dalmasıyla altüst olur. Zara ve en yakın arkadaşı Luke, zorla isteklerini yerine getirmeye mecbur bırakılır. Olayın ardından, iç çatışmalar yaşayan dedektif Rhys, insanların emeklilik fonlarından çalınan 4 milyar sterlinin peşine düşer. Zamanla yarışan Rhys, bu devasa hırsızlığın arkasında kimlerin olduğunu ve nedenini ortaya çıkarmaya çalışır.",
     "cast": [
       {
-        "id": "c41",
+        "id": "c1",
         "name": "Sophie Turner",
         "character": "Zara Dunne",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sophie-turner.jpg-thumb-detay.webp"
       },
       {
-        "id": "c42",
+        "id": "c2",
         "name": "Archie Madekwe",
         "character": "Luke",
         "image": "https://filmmakinesi.to/uploads/oyuncular/archie-madekwe.jpg-thumb-detay.webp"
       },
       {
-        "id": "c43",
+        "id": "c3",
         "name": "Jacob Fortune-Lloyd",
         "character": "DCI Rhys Covac",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jacob-fortune-lloyd.jpg-thumb-detay.webp"
       },
       {
-        "id": "c44",
+        "id": "c4",
         "name": "Andrew Howard",
         "character": "Snipper",
         "image": "https://filmmakinesi.to/uploads/oyuncular/andrew-howard.jpg-thumb-detay.webp"
@@ -398,7 +442,11 @@
   {
     "id": "12",
     "title": "His & Hers",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.1,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -406,25 +454,25 @@
     "description": "Anna, içine kapanık bir eski haber spikeri, memleketinde işlenen bir cinayet davasına takıntılı hale gelir. Dedektif Jack Harper, Anna'nın olaydaki rolünden şüphelenerek onu soruşturmasının merkezine alır. Anna'nın geçmişiyle yüzleşmesi ve gerçeği ortaya çıkarması gerekirken, Jack de kendi içsel çatışmalarıyla mücadele eder. Bu karmaşık ilişkiler ağı, hem gerilimi hem de duygusal derinliği artırır. İkili, çözülmesi zor bir bilmeceyle karşı karşıya kalır ve sınırları zorlayarak gerçekleri gün yüzüne çıkarmak için amansız bir mücadeleye girişir.",
     "cast": [
       {
-        "id": "c45",
+        "id": "c1",
         "name": "Tessa Thompson",
         "character": "Anna Andrews",
         "image": "https://filmmakinesi.to/uploads/oyuncular/tessa-thompson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c46",
+        "id": "c2",
         "name": "Jon Bernthal",
         "character": "Jack Harper",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jon-bernthal.jpg-thumb-detay.webp"
       },
       {
-        "id": "c47",
+        "id": "c3",
         "name": "Pablo Schreiber",
         "character": "Richard Jones",
         "image": "https://filmmakinesi.to/uploads/oyuncular/pablo-schreiber.jpg-thumb-detay.webp"
       },
       {
-        "id": "c48",
+        "id": "c4",
         "name": "Crystal Fox",
         "character": "Alice",
         "image": "https://filmmakinesi.to/uploads/oyuncular/crystal-r-fox.jpg-thumb-detay.webp"
@@ -434,7 +482,11 @@
   {
     "id": "13",
     "title": "I Will Find You",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.1,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -442,25 +494,25 @@
     "description": "Oğlunun cinayetinden mesul tutularak demir parmaklıklar ardına gönderilen bir babanın yüreği, çocuğunun hayatta olabileceği ihtimaliyle yeniden atmaya başlar. Adaletsizliğin prangalarından kurtulma arzusuyla yanıp tutuşan adam, gerçeğin peşine düşer. Evladına kavuşma umuduyla çıktığı bu çetin yolda, karşısına çıkacak her engeli aşmaya kararlıdır; zira bir babanın sevgisi, en karanlık zindanları bile aydınlatabilecek güçtedir. Bu amansız mücadele, hem kişisel bir kefaret arayışı hem de sarsılmaz bir aile bağının destanıdır.",
     "cast": [
       {
-        "id": "c49",
+        "id": "c1",
         "name": "Sam Worthington",
         "character": "David Burroughs",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sam-worthington.jpg-thumb-detay.webp"
       },
       {
-        "id": "c50",
+        "id": "c2",
         "name": "Britt Lower",
         "character": "Rachel Mills",
         "image": "https://filmmakinesi.to/uploads/oyuncular/britt-lower.jpg-thumb-detay.webp"
       },
       {
-        "id": "c51",
+        "id": "c3",
         "name": "Logan Browning",
         "character": "Sarah Greer",
         "image": "https://filmmakinesi.to/uploads/oyuncular/logan-browning.jpg-thumb-detay.webp"
       },
       {
-        "id": "c52",
+        "id": "c4",
         "name": "Erin Richards",
         "character": "Cheryl Dreason",
         "image": "https://filmmakinesi.to/uploads/oyuncular/erin-richards.jpg-thumb-detay.webp"
@@ -470,7 +522,11 @@
   {
     "id": "14",
     "title": "FBI",
-    "genres": ["Aksiyon", "Dram", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.1,
     "seasons": "9 Sezon",
     "year": "2018",
@@ -478,25 +534,25 @@
     "description": "Ülke güvenliğini tehdit eden terör ve organize suçlarla mücadele eden bir grup yetenekli FBI ajanı, kendi hayatlarını riske atarak etkileyici operasyonlara imza atıyor. Her biri farklı beceri ve uzmanlıklarıyla dikkat çeken bu ajanlar, soluk kesen maceralarda izleyiciyi ekrana kilitliyor.",
     "cast": [
       {
-        "id": "c53",
+        "id": "c1",
         "name": "Missy Peregrym",
         "character": "FBI SA Maggie Bell",
         "image": "https://filmmakinesi.to/uploads/oyuncular/missy-peregrym.jpg-thumb-detay.webp"
       },
       {
-        "id": "c54",
+        "id": "c2",
         "name": "Zeeko Zaki",
         "character": "FBI SA Omar Adom 'OA' Zidan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/zeeko-zaki.jpg-thumb-detay.webp"
       },
       {
-        "id": "c55",
+        "id": "c3",
         "name": "Jeremy Sisto",
         "character": "FBI SA Jubal Valentine",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jeremy-sisto.jpg-thumb-detay.webp"
       },
       {
-        "id": "c56",
+        "id": "c4",
         "name": "Alana de la Garza",
         "character": "FBI SA Isobel Castille",
         "image": "https://filmmakinesi.to/uploads/oyuncular/alana-de-la-garza.jpg-thumb-detay.webp"
@@ -506,7 +562,11 @@
   {
     "id": "15",
     "title": "Scarpetta",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.1,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -514,25 +574,25 @@
     "description": "Adli patolojinin zirvedeki ismi Dr. Kay Scarpetta, Virginia Adli Tıp Kurumu Başkanlığı görevine geri döner. Bu dönüş, onu geçmişin gölgeleriyle yüzleştiren tüyler ürpertici bir cinayetle kesişir; zira vaka, yıllar önceki ilk büyük davasını ürkütücü bir şekilde anımsatmaktadır. 1998 yılına geri döndüğümüzde ise Scarpetta, Dedektif Pete Marino ve FBI Ajanı Benton Wesley ile birlikte acımasız seri cinayetleri çözmek için zamanla yarışmaktadır. Patricia Cornwell'in çok satan romanlarından uyarlanmıştır.",
     "cast": [
       {
-        "id": "c57",
+        "id": "c1",
         "name": "Nicole Kidman",
         "character": "Kay Scarpetta",
         "image": "https://filmmakinesi.to/uploads/oyuncular/nicole-kidman.jpg-thumb-detay.webp"
       },
       {
-        "id": "c58",
+        "id": "c2",
         "name": "Jamie Lee Curtis",
         "character": "Dorothy Farinelli",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jamie-lee-curtis-340.jpg-thumb-detay.webp"
       },
       {
-        "id": "c59",
+        "id": "c3",
         "name": "Ariana DeBose",
         "character": "Lucy Farinelli-Watson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ariana-debose.jpg-thumb-detay.webp"
       },
       {
-        "id": "c60",
+        "id": "c4",
         "name": "Bobby Cannavale",
         "character": "Pete Marino",
         "image": "https://filmmakinesi.to/uploads/oyuncular/bobby-cannavale.jpg-thumb-detay.webp"
@@ -542,7 +602,11 @@
   {
     "id": "16",
     "title": "Spider-Noir",
-    "genres": ["Aksiyon", "Dram", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.6,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -550,25 +614,25 @@
     "description": "Özel dedektif Ben Reilly, New York'un gölgelerinde basit görünen birkaç vakayı üstlenir. Ancak bu sıradan başlangıç, onu şehrin yeraltı dünyasının acımasız gangsterleriyle, korkunç canavarlarla ve esrarengiz, ölümcül bir kadınla karşı karşıya getirir. Bu tehlikeli yolculuk, Reilly'yi kaçınılmaz olarak kendi geçmişiyle, yani bir zamanlar New York'un tek süper kahramanı olan Örümcek Adam kimliğiyle yüzleşmeye zorlar. Şehrin karanlık sırları ve kendi unutulmuş mirası arasında sıkışıp kalan Reilly, kendini beklenmedik bir hesaplaşmanın eşiğinde bulur.",
     "cast": [
       {
-        "id": "c61",
+        "id": "c1",
         "name": "Nicholas Cage",
         "character": "Ben Reilly",
         "image": "https://filmmakinesi.to/uploads/oyuncular/nicolas-cage.jpg-thumb-detay.webp"
       },
       {
-        "id": "c62",
+        "id": "c2",
         "name": "Lamorne Morris",
         "character": "Robbie Robertson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lamorne-morris.jpg-thumb-detay.webp"
       },
       {
-        "id": "c63",
+        "id": "c3",
         "name": "Li Jun Li",
         "character": "Cat Hardy",
         "image": "https://filmmakinesi.to/uploads/oyuncular/li-jun-li.jpg-thumb-detay.webp"
       },
       {
-        "id": "c64",
+        "id": "c4",
         "name": "Karen Rodriguez",
         "character": "Janet Ruiz",
         "image": "https://filmmakinesi.to/uploads/oyuncular/karen-rodriguez.jpg-thumb-detay.webp"
@@ -578,7 +642,11 @@
   {
     "id": "17",
     "title": "The Wire",
-    "genres": ["Gerilim", "Dram", "Suç"],
+    "genres": [
+      "Gerilim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 9.3,
     "seasons": "5 Sezon",
     "year": "2002",
@@ -586,25 +654,25 @@
     "description": "Baltimore, Amerika'nın 26. büyük şehri ve Maryland'in en büyük şehri olarak, The Wire dizisinin sahne arkasında yatan şehir. The Wire, TV'de hikaye anlatıcılığının öncülerinden biri olarak hafızalarda silinmez bir iz bırakıyor. HBO’nun daha önce OZ ve The Sopranos ile elde ettiği başarının ardından, kanal, bağımsız ve kaliteli yapımlar sunma hedefiyle yeni bir dizi arayışına girdi. Bu noktada, The Corner kitabını mini diziye uyarlayan David Simon, yeni bir projeyle HBO’ya başvurdu. Simon, “Bu bir polis-suçlu kovalamacası olmayacak. İlk bakışta öyle görünebilir ama bu bir Baltimore hikayesi” diyerek projesini tanıttı. The Wire, suç, adalet, kentsel dönüşüm, siyasi otorite gibi konular üzerinden Baltimore'un yaşam dinamiklerini gözler önüne seriyor. Her sezonunda Baltimore'un farklı bir yönünü keşfedeceğiniz dizide, iyilik ve kötülük arasındaki çizgiyi ayırt etmek zorlaşıyor. The Wire, HBO’nun itibarını artırırken TV dünyasına gerçekçilik, görsel hikaye anlatımı ve sosyal eleştiri gibi önemli kavramlar kazandırdı.",
     "cast": [
       {
-        "id": "c65",
+        "id": "c1",
         "name": "Dominic West",
         "character": "DT. Jimmy McNulty",
         "image": "https://filmmakinesi.to/uploads/oyuncular/dominic-west.jpg-thumb-detay.webp"
       },
       {
-        "id": "c66",
+        "id": "c2",
         "name": "Lance Reddick",
         "character": "LT. Cedric Daniels",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lance-reddick.jpg-thumb-detay.webp"
       },
       {
-        "id": "c67",
+        "id": "c3",
         "name": "Sonja Sohn",
         "character": "Detective Shakima Greggs",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sonja-sohn.jpg-thumb-detay.webp"
       },
       {
-        "id": "c68",
+        "id": "c4",
         "name": "Wendell Pierce",
         "character": "Detective William 'Bunk' Moreland",
         "image": "https://filmmakinesi.to/uploads/oyuncular/wendell-pierce.jpg-thumb-detay.webp"
@@ -614,7 +682,11 @@
   {
     "id": "18",
     "title": "Ballard",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.5,
     "seasons": "1 Sezon",
     "year": "2025",
@@ -622,25 +694,25 @@
     "description": "Dedektif Renée Ballard, acımasız bir seri katilin peşine düşerken, cinayet ve yolsuzluk dolu bir ağın içine sürüklenir. Aynı zamanda, onun değer verdiği her şeyi tehdit eden karanlık bir polis komplosunu açığa çıkarır. Kendi içsel sorunlarıyla da mücadele eden Ballard, hem suçluları hem de meslektaşlarını alt ederek kurbanlar ve aileleri için adaleti sağlamak zorundadır.",
     "cast": [
       {
-        "id": "c69",
+        "id": "c1",
         "name": "Maggie Q",
         "character": "Renee Ballard",
         "image": "https://filmmakinesi.to/uploads/oyuncular/maggie-q.jpg-thumb-detay.webp"
       },
       {
-        "id": "c70",
+        "id": "c2",
         "name": "Courteny Taylor",
         "character": "Samira Parker",
         "image": "https://filmmakinesi.to/uploads/oyuncular/courtney-taylor.jpg-thumb-detay.webp"
       },
       {
-        "id": "c71",
+        "id": "c3",
         "name": "John Carroll Lynch",
         "character": "Thomas Laffont",
         "image": "https://filmmakinesi.to/uploads/oyuncular/john-carroll-lynch.jpg-thumb-detay.webp"
       },
       {
-        "id": "c72",
+        "id": "c4",
         "name": "Michael Mosley",
         "character": "Ted Rawls",
         "image": "https://filmmakinesi.to/uploads/oyuncular/michael-mosley.jpg-thumb-detay.webp"
@@ -650,7 +722,11 @@
   {
     "id": "19",
     "title": "Sheriff Country",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.9,
     "seasons": "1 Sezon",
     "year": "2025",
@@ -658,25 +734,25 @@
     "description": "Küçük bir kasaba olan Edgewater'da devriye gezen Mickey Fox, suç faaliyetlerini araştırırken, eski mahkûm babasıyla ve başı belada olan kızıyla ilgili gizemli bir olayla mücadele eder. Mickey, kasabanın huzurunu sağlamak ve ailesinin geçmişinin gölgelerinden kurtulmak için çabalarken, kendisini karmaşık bir olay örgüsünün içinde bulur. Kızının yaşadığı sır perdesini aralarken, hem kişisel hem de profesyonel hayatında beklenmedik zorluklarla yüzleşir. Mickey'nin yolculuğu, adalet ve aile arasında dengede kalmaya çalışırken derinlemesine bir karakter incelemesi sunar.",
     "cast": [
       {
-        "id": "c73",
+        "id": "c1",
         "name": "Morena Baccarin",
         "character": "Mickey Fox",
         "image": "https://filmmakinesi.to/uploads/oyuncular/morena-baccarin.jpg-thumb-detay.webp"
       },
       {
-        "id": "c74",
+        "id": "c2",
         "name": "W. Earl Brown",
         "character": "Wes Fox",
         "image": "https://filmmakinesi.to/uploads/oyuncular/w-earl-brown.jpg-thumb-detay.webp"
       },
       {
-        "id": "c75",
+        "id": "c3",
         "name": "Cristopher Gorham",
         "character": "Travis Fraley",
         "image": "https://filmmakinesi.to/uploads/oyuncular/christopher-gorham.jpg-thumb-detay.webp"
       },
       {
-        "id": "c76",
+        "id": "c4",
         "name": "Michele Weaver",
         "character": "Cassidiy Campbell",
         "image": "https://filmmakinesi.to/uploads/oyuncular/michele-weaver.jpg-thumb-detay.webp"
@@ -686,7 +762,11 @@
   {
     "id": "20",
     "title": "The Residence",
-    "genres": ["Komedi", "Dram", "Suç"],
+    "genres": [
+      "Komedi",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.7,
     "seasons": "1 Sezon",
     "year": "2025",
@@ -694,25 +774,25 @@
     "description": "Beyaz Saray’da düzenlenen resmi bir akşam yemeğinde işlenen cinayet, 150’den fazla kişinin potansiyel şüpheli olması nedeniyle oldukça karmaşık bir hale gelir. Washington'un alışılmadık ve zeki polis dedektifi Cordelia Cupp, davanın başına geçer. Kendine özgü mizah anlayışı ve kararlılığıyla bilinen Cordelia, hükümet binasının labirent gibi koridorlarında zorluklarla yüzleşmeye hazırdır. Onun farklı yöntemlerine şüpheyle yaklaşan FBI ajanı Edwin Park ise, Cordelia’ya eşlik eder. İkili, ipuçlarının peşinde koşarken ve şüphelileri sorgularken, karanlık olayları aydınlatmak için mücadele ederler.",
     "cast": [
       {
-        "id": "c77",
+        "id": "c1",
         "name": "Uzo Aduba",
         "character": "Cordelia Cupp",
         "image": "https://filmmakinesi.to/uploads/oyuncular/uzo-aduba.jpg-thumb-detay.webp"
       },
       {
-        "id": "c78",
+        "id": "c2",
         "name": "Giancarlo Esposito",
         "character": "A.B Wynter",
         "image": "https://filmmakinesi.to/uploads/oyuncular/giancarlo-esposito.jpg-thumb-detay.webp"
       },
       {
-        "id": "c79",
+        "id": "c3",
         "name": "Molly Griggs",
         "character": "Lilly Schumacher",
         "image": "https://filmmakinesi.to/uploads/oyuncular/molly-griggs.jpg-thumb-detay.webp"
       },
       {
-        "id": "c80",
+        "id": "c4",
         "name": "Ken Marino",
         "character": "Harry Hollinger",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ken-marino.jpg-thumb-detay.webp"
@@ -722,7 +802,11 @@
   {
     "id": "21",
     "title": "You're Killing Me",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.4,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -730,25 +814,25 @@
     "description": "New England'ın şirin bir kasabasında, çok satan romancı Allie ile hevesli yazar ve podcast yayıncısı Andi'nin yolları, ortak bir arkadaşlarının esrarengiz cinayetini çözmek için kesişir. İki farklı dünyanın insanı olan bu ikili, acı kaybın gölgesinde, katili bulmak adına beklenmedik bir ittifak kurar. Karanlık sırlar ve kasabanın derinliklerine gömülmüş gerçekler, onları karmaşık bir maceranın içine çekerken, dostlukları da sınanacaktır.",
     "cast": [
       {
-        "id": "c81",
+        "id": "c1",
         "name": "Brooke Shields",
         "character": "Allison Chandler",
         "image": "https://filmmakinesi.to/uploads/oyuncular/brooke-shields.jpg-thumb-detay.webp"
       },
       {
-        "id": "c82",
+        "id": "c2",
         "name": "Amalia Williamson",
         "character": "Andrea Walker",
         "image": "https://filmmakinesi.to/uploads/oyuncular/amalia-williamson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c83",
+        "id": "c3",
         "name": "Tom Cavanagh",
         "character": "Jack Kerrigan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/tom-cavanagh.jpg-thumb-detay.webp"
       },
       {
-        "id": "c84",
+        "id": "c4",
         "name": "Jason Diaz",
         "character": "Noah",
         "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/1LfNONb0tFwCWATwCRjvCTTJnKY.jpg"
@@ -758,7 +842,11 @@
   {
     "id": "22",
     "title": "Elsbeth",
-    "genres": ["Komedi", "Dram", "Suç"],
+    "genres": [
+      "Komedi",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.5,
     "seasons": "4 Sezon",
     "year": "2024",
@@ -766,25 +854,25 @@
     "description": "Oldukça zeki fakat alışılmışın dışında bir üsluba sahip avukat Elsbeth Tascioni, Chicago'da elde ettiği başarılı kariyerinin ardından bilgi birikimini New York Polis Teşkilatı ile paylaşmaya karar verir. Ancak, Elsbeth'in sıradışı yöntemleri ve alışılmadık yaklaşımı, hem meslektaşları hem de üstleri tarafından şüpheyle karşılanır. Bu durum, Elsbeth'in hem kendi yeteneklerini kanıtlaması hem de adaletin sağlanması için mücadele etmesini gerektirir. Dizi, Elsbeth'in zekâsı, mizah anlayışı ve sıra dışı yöntemleriyle suç dünyasının karmaşık yapısını çözmeye çalışırken yaşadığı zorlukları ve başarılarını konu alıyor.",
     "cast": [
       {
-        "id": "c85",
+        "id": "c1",
         "name": "Carrie Preston",
         "character": "Elsbeth Tascioni",
         "image": "https://filmmakinesi.to/uploads/oyuncular/carrie-preston.jpg-thumb-detay.webp"
       },
       {
-        "id": "c86",
+        "id": "c2",
         "name": "Carra Patterson",
         "character": "Kaya Blanke",
         "image": "https://filmmakinesi.to/uploads/oyuncular/carra-patterson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c87",
+        "id": "c3",
         "name": "Wendell Pierce",
         "character": "Captain C.W Wagner",
         "image": "https://filmmakinesi.to/uploads/oyuncular/wendell-pierce.jpg-thumb-detay.webp"
       },
       {
-        "id": "c88",
+        "id": "c4",
         "name": "Daniel K. Isaac",
         "character": "LT. Steve Connor",
         "image": "https://filmmakinesi.to/uploads/oyuncular/daniel-k-isaac.jpg-thumb-detay.webp"
@@ -794,7 +882,11 @@
   {
     "id": "23",
     "title": "High Potential",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.5,
     "seasons": "2 Sezon",
     "year": "2024",
@@ -802,25 +894,25 @@
     "description": "Üç çocuğunu tek başına büyüten Morgan, üstün zekâsı sayesinde hayatını değiştirme fırsatı yakalar. Polis departmanında temizlikçi olarak çalışırken, kanıtları dikkatlice inceleyip yeniden düzenleyerek karmaşık bir suçun çözülmesine katkıda bulunur. Morgan’ın bu beklenmedik başarısı, onun ve ailesinin hayatını farklı bir yöne sürükler.",
     "cast": [
       {
-        "id": "c89",
+        "id": "c1",
         "name": "Kaitlin Olson",
         "character": "Morgan Gillory",
         "image": "https://filmmakinesi.to/uploads/oyuncular/kaitlin-olson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c90",
+        "id": "c2",
         "name": "Daniel Sunjata",
         "character": "Adam Karadec",
         "image": "https://filmmakinesi.to/uploads/oyuncular/daniel-sunjata.jpg-thumb-detay.webp"
       },
       {
-        "id": "c91",
+        "id": "c3",
         "name": "Javicia Leslie",
         "character": "Daphne Forrester",
         "image": "https://filmmakinesi.to/uploads/oyuncular/javicia-leslie.jpg-thumb-detay.webp"
       },
       {
-        "id": "c92",
+        "id": "c4",
         "name": "Deniz Akdeniz",
         "character": "Lev Ozdil",
         "image": "https://filmmakinesi.to/uploads/oyuncular/deniz-akdeniz.jpg-thumb-detay.webp"
@@ -830,7 +922,11 @@
   {
     "id": "24",
     "title": "Barry",
-    "genres": ["Aksiyon", "Komedi", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Komedi",
+      "Suç"
+    ],
     "rating": 8.3,
     "seasons": "4 Sezon",
     "year": "2018",
@@ -838,25 +934,25 @@
     "description": "Bill Hader’ın hem başrolünü üstlendiği hem de yönetmenliğini yaptığı \"Barry\", kara mizah türünde bir dizi olarak karşımıza çıkıyor. Başarısızlıklarla dolu yaşamından bıkan depresif tetikçi Barry, oyunculuk kariyerini denemek için Los Angeles’a gidiyor. Burada bir oyunculuk kursuna katılarak yeni bir başlangıç yapmayı ümit eden Barry, bu süreçte farklı hayalleri olan insanlarla tanışıyor. Ancak geçmişindeki karanlık suçlar peşini bırakmayarak, Barry’nin yeni hayatını tehdit etmeye devam ediyor.",
     "cast": [
       {
-        "id": "c93",
+        "id": "c1",
         "name": "Bill Hader",
         "character": "Barry Berkman",
         "image": "https://filmmakinesi.to/uploads/oyuncular/bill-hader.jpg-thumb-detay.webp"
       },
       {
-        "id": "c94",
+        "id": "c2",
         "name": "Sarah Goldberg",
         "character": "Sally Reed",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sarah-goldberg.jpg-thumb-detay.webp"
       },
       {
-        "id": "c95",
+        "id": "c3",
         "name": "Anthony Carrigan",
         "character": "Noho Hank",
         "image": "https://filmmakinesi.to/uploads/oyuncular/anthony-carrigan.jpg-thumb-detay.webp"
       },
       {
-        "id": "c96",
+        "id": "c4",
         "name": "Henry Winkler",
         "character": "Gene Cousineau",
         "image": "https://filmmakinesi.to/uploads/oyuncular/henry-winkler.jpg-thumb-detay.webp"
@@ -866,7 +962,11 @@
   {
     "id": "25",
     "title": "Boston Blue",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.3,
     "seasons": "2 Sezon",
     "year": "2025",
@@ -874,25 +974,25 @@
     "description": "NYPD Dedektifi Danny Reagan, Boston Polis Teşkilatı'nda yeni bir görev alır ve kendisi gibi kolluk kuvvetleri geçmişine sahip Dedektif Lena Silver ile ortak olur. Silver ailesi, Bölge Savcısı Mae Silver, Polis Müdürü Sarah Silver, acemi polis Jonah Silver ve Rahip Edwin Peters gibi üyelerden oluşmaktadır. Reagan, Boston'da çalışırken aynı zamanda oğlu Sean ile yeniden bağ kurmayı umut eder. Bu yeni şehirde, ailevi ilişkiler ve mesleki sorumluluklar arasında denge kurmaya çalışırken, karmaşık suçlarla mücadele eder.",
     "cast": [
       {
-        "id": "c97",
+        "id": "c1",
         "name": "Donnie Wahlberg",
         "character": "Danny Reagan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/donnie-wahlberg.jpg-thumb-detay.webp"
       },
       {
-        "id": "c98",
+        "id": "c2",
         "name": "Sonequa Martin-Green",
         "character": "Lena Silver",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sonequa-martin-green.jpg-thumb-detay.webp"
       },
       {
-        "id": "c99",
+        "id": "c3",
         "name": "Ernie Hudson",
         "character": "Reverend Edwin Peters",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ernie-hudson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c100",
+        "id": "c4",
         "name": "Maggie Lawson",
         "character": "Sarah Silver",
         "image": "https://filmmakinesi.to/uploads/oyuncular/maggie-lawson.jpg-thumb-detay.webp"
@@ -902,7 +1002,11 @@
   {
     "id": "26",
     "title": "Furious",
-    "genres": ["Gerilim", "Dram", "Suç"],
+    "genres": [
+      "Gerilim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.8,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -910,25 +1014,25 @@
     "description": "Adalet, bazen en karanlık labirentlerde yolunu kaybeder. FBI ajanı Alice Black, kendi zihninin dehlizlerinde kaybolmuş, soğukkanlı ve dahi bir kadın seri katilin izini sürmektedir. Her ikisi de kendi mutlak doğrularının peşinde, adaleti kendi yöntemleriyle aramaktadır. Ancak bu amansız kedi-fare oyununda yolları kesiştikçe, av ile avcı arasındaki sınırlar belirsizleşir. Doğru ve yanlışın, iyi ve kötünün birbirine karıştığı bu tehlikeli yakınlaşmada Alice, adaleti sağlamak ile canavarlaştığı o ince çizgide yürümek arasında bir seçim yapmak zorunda kalacaktır.",
     "cast": [
       {
-        "id": "c101",
+        "id": "c1",
         "name": "Emmy Rossum",
         "character": "Alice Black",
         "image": "https://filmmakinesi.to/uploads/oyuncular/emmy-rossum.jpg-thumb-detay.webp"
       },
       {
-        "id": "c102",
+        "id": "c2",
         "name": "Lola Petticrew",
         "character": "Catherine Grace",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lola-petticrew.jpg-thumb-detay.webp"
       },
       {
-        "id": "c103",
+        "id": "c3",
         "name": "Scoot McNairy",
         "character": "Danny Kelly",
         "image": "https://filmmakinesi.to/uploads/oyuncular/scoot-mcnairy.jpg-thumb-detay.webp"
       },
       {
-        "id": "c104",
+        "id": "c4",
         "name": "Quincy Tyler Bernstine",
         "character": "Nora Washington",
         "image": "https://filmmakinesi.to/uploads/oyuncular/quincy-tyler-bernstine.jpg-thumb-detay.webp"
@@ -938,7 +1042,11 @@
   {
     "id": "27",
     "title": "The Idaho Murders: College Nightmare",
-    "genres": ["Belgesel", "Dram", "Suç"],
+    "genres": [
+      "Belgesel",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.7,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -946,25 +1054,25 @@
     "description": "Idaho Üniversitesi kampüsünü sarsan ve dört genç öğrencinin hayatını hayattan koparan o karanlık gece, bu belgeselde tüm çıplaklığıyla masaya yatırılıyor. Olay gecesine ait ürpertici polis vücut kamerası kayıtları, kurbanların son anlarına ışık tutan kişisel mesajlaşmaları ve geride kalan yakınlarının yürek burkan tanıklıkları ilk kez bir araya geliyor. Trajedinin perde arkasını aralayan yapım, izleyiciyi sadece bir cinayet soruşturmasının detaylarına değil, adalet arayışının getirdiği derin acıya da ortak ediyor.",
     "cast": [
       {
-        "id": "c105",
+        "id": "c1",
         "name": "Anthony Dahlinger",
         "character": "Chief Detective",
         "image": "https://m.media-amazon.com/images/M/MV5BNTc5YWNjODMtOTU3ZS00YzYwLTg1YzQtYmUyNzVjYTVhMmYyXkEyXkFqcGc@._V1_QL75_UX776_.jpg"
       },
       {
-        "id": "c106",
+        "id": "c2",
         "name": "Cooper Atkinson",
         "character": "Self Ethans Friend",
         "image": "https://m.media-amazon.com/images/M/MV5BNDdmMTBiMDktZmFiYS00NzFhLThjNzktNzZkOWM0MDZjZWNmXkEyXkFqcGc@._V1_QL75_UX314_.jpg"
       },
       {
-        "id": "c107",
+        "id": "c3",
         "name": "Jeffrey Kernodle",
         "character": "Self Xanas Father",
         "image": "https://m.media-amazon.com/images/M/MV5BNmEyODRlMDUtYWQ3ZC00NDgzLWE0NjMtOWVkN2I5NjBlZTBkXkEyXkFqcGc@._V1_QL75_UX444_.jpg"
       },
       {
-        "id": "c108",
+        "id": "c4",
         "name": "Alivea Goncalves Stevenson",
         "character": "Self Xanas Friend",
         "image": "https://filmmakinesi.to/uploads/oyuncular/alivea-goncalves-stevenson.jpg-thumb-detay.webp"
@@ -974,7 +1082,11 @@
   {
     "id": "28",
     "title": "R.J. Decker",
-    "genres": ["Aksiyon", "Dram", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.1,
     "seasons": "2 Sezon",
     "year": "2026",
@@ -982,25 +1094,25 @@
     "description": "Güney Florida'nın neon ışıkları ve gölgelerinde, eski mahkum fotoğrafçı RJ Decker, kendisini özel dedektiflik dünyasının girdabında bulur. Her vaka bir öncekinden daha tuhaf, her ipucu onu geçmişine biraz daha yaklaştırır. Bu karmaşık labirentte yolunu bulurken, gazeteci eski sevgilisi, onun polis eşi ve geçmişinden gelen esrarengiz bir kadın ona eşlik eder. Bu kadın, Decker'ı ya kurtuluşa taşıyacak ya da tamamen yok edecektir. Sırlar açığa çıktıkça, Decker sadece suçluları değil, kendi içindeki karanlığı da aydınlatmak zorunda kalır.",
     "cast": [
       {
-        "id": "c109",
+        "id": "c1",
         "name": "Scott Speedman",
         "character": "R.C Decker",
         "image": "https://filmmakinesi.to/uploads/oyuncular/scott-speedman.jpg-thumb-detay.webp"
       },
       {
-        "id": "c110",
+        "id": "c2",
         "name": "Jaina Lee Ortiz",
         "character": "Emilia Ochoa",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jaina-lee-ortiz.jpg-thumb-detay.webp"
       },
       {
-        "id": "c111",
+        "id": "c3",
         "name": "Kevin Rankin",
         "character": "Aloysius Aiken",
         "image": "https://filmmakinesi.to/uploads/oyuncular/kevin-rankin.jpg-thumb-detay.webp"
       },
       {
-        "id": "c112",
+        "id": "c4",
         "name": "Adelaide Clemens",
         "character": "Catherine Delacroix",
         "image": "https://filmmakinesi.to/uploads/oyuncular/adelaide-clemens.jpg-thumb-detay.webp"
@@ -1010,7 +1122,11 @@
   {
     "id": "29",
     "title": "Lanterns",
-    "genres": ["Aksiyon", "Macera", "Bilim Kurgu"],
+    "genres": [
+      "Aksiyon",
+      "Macera",
+      "Bilim Kurgu"
+    ],
     "rating": 7.7,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -1018,25 +1134,25 @@
     "description": "Kozmik asayişin koruyucuları, çaylak John Stewart ve efsanevi Yeşil Fener Hal Jordan, bu kez evrenin derinliklerinde değil, Amerika’nın taşrasında beliren karanlık bir düğümü çözmek için yeryüzüne iniyor. İlk bakışta sıradan görünen bir cinayet vakası, ikiliyi Dünya’nın ücra bir köşesinde saklanan, kökleri derinlere uzanan tekinsiz bir komplonun içine çekiyor. Yıldızlararası adaleti sağlamaya alışmış bu iki zıt karakter, insanlığın en karanlık sırlarıyla yüzleşirken hem birbirlerine güvenmeyi öğrenmek hem de galaksiyi tehdit eden bu gizemi aydınlatmak zorundadır.",
     "cast": [
       {
-        "id": "c113",
+        "id": "c1",
         "name": "Kyle Chandler",
         "character": "Hal Jordan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/kyle-chandler.jpg-thumb-detay.webp"
       },
       {
-        "id": "c114",
+        "id": "c2",
         "name": "Aaron Pierre",
         "character": "John Stewart",
         "image": "https://filmmakinesi.to/uploads/oyuncular/aaron-pierre.jpg-thumb-detay.webp"
       },
       {
-        "id": "c115",
+        "id": "c3",
         "name": "Kelly Macdonald",
         "character": "Sheriff Kerry Kane",
         "image": "https://filmmakinesi.to/uploads/oyuncular/kelly-macdonald.jpg-thumb-detay.webp"
       },
       {
-        "id": "c116",
+        "id": "c4",
         "name": "Garret Dillahunt",
         "character": "Will Macon",
         "image": "https://filmmakinesi.to/uploads/oyuncular/garret-dillahunt.jpg-thumb-detay.webp"
@@ -1046,7 +1162,11 @@
   {
     "id": "30",
     "title": "Long Bright River",
-    "genres": ["Gerilim", "Dram", "Suç"],
+    "genres": [
+      "Gerilim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.8,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -1054,25 +1174,25 @@
     "description": "Mickey, Philadelphia'nın opioid krizinin etkisi altındaki bir mahallesinde görev yapan bir polis memurudur. Toplum, esrarengiz bir dizi cinayetle sarsıldığında, Mickey bu olayların düşündüğünden çok daha fazla kişisel bağlantısı olduğundan şüphelenmeye başlar. Araştırması derinleştikçe, kendi geçmişinin bu suçlarla karmaşık bir bağ içinde olabileceğini keşfeder ve geçmişinin karanlık yönleriyle yüzleşmek zorunda kalır.",
     "cast": [
       {
-        "id": "c117",
+        "id": "c1",
         "name": "Amanda Seyfried",
         "character": "Mickey",
         "image": "https://filmmakinesi.to/uploads/oyuncular/amanda-seyfried.jpg-thumb-detay.webp"
       },
       {
-        "id": "c118",
+        "id": "c2",
         "name": "Nicholas Pinnock",
         "character": "Truman Dawes",
         "image": "https://filmmakinesi.to/uploads/oyuncular/nicholas-pinnock.jpg-thumb-detay.webp"
       },
       {
-        "id": "c119",
+        "id": "c3",
         "name": "Ashleigh Cummings",
         "character": "Kacey",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ashleigh-cummings.jpg-thumb-detay.webp"
       },
       {
-        "id": "c120",
+        "id": "c4",
         "name": "Callum Vinson",
         "character": "Thomas Fitzpatrick",
         "image": "https://filmmakinesi.to/uploads/oyuncular/callum-vinson.jpg-thumb-detay.webp"
@@ -1082,7 +1202,11 @@
   {
     "id": "31",
     "title": "Cross",
-    "genres": ["Aksiyon", "Dram", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.2,
     "seasons": "2 Sezon",
     "year": "2024",
@@ -1090,25 +1214,25 @@
     "description": "Alex Cross, hem dedektif hem de adli psikolog olarak, katillerin ve kurbanların psikolojilerini derinlemesine inceleyerek suçluları teşhis etme ve yakalama konusunda eşsiz bir yeteneğe sahiptir. Aynı zamanda sevgi dolu bir baba olan Cross, suçluları yakalama konusunda saplantılı bir kararlılıkla hareket eder. Ancak, onu en çok etkileyen ve çözmekte zorlandığı tek bir dava vardır: kendi karısının cinayeti.",
     "cast": [
       {
-        "id": "c121",
+        "id": "c1",
         "name": "Aldis Hodge",
         "character": "Alex Cross",
         "image": "https://filmmakinesi.to/uploads/oyuncular/aldis-hodge.jpg-thumb-detay.webp"
       },
       {
-        "id": "c122",
+        "id": "c2",
         "name": "Isaiah Mustafa",
         "character": "John Sampson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/isaiah-mustafa.jpg-thumb-detay.webp"
       },
       {
-        "id": "c123",
+        "id": "c3",
         "name": "Juanita Jennings",
         "character": "Regina Cross",
         "image": "https://filmmakinesi.to/uploads/oyuncular/juanita-jennings.jpg-thumb-detay.webp"
       },
       {
-        "id": "c124",
+        "id": "c4",
         "name": "Alona Tal",
         "character": "Kayla Craig",
         "image": "https://filmmakinesi.to/uploads/oyuncular/alona-tal.jpg-thumb-detay.webp"
@@ -1118,7 +1242,11 @@
   {
     "id": "32",
     "title": "Matlock",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.5,
     "seasons": "2 Sezon",
     "year": "2024",
@@ -1126,25 +1254,25 @@
     "description": "Gençlik yıllarında büyük başarılar elde eden dahi yetmişlerindeki Madeline Matlock, saygın bir hukuk firmasına geri döner. Burada, alçakgönüllü tavırları ve kurnaz taktikleriyle davaları kazanır ve içerdeki yolsuzlukları ortaya çıkarır. Aynı isimli klasik televizyon dizisinden esinlenilmiştir.",
     "cast": [
       {
-        "id": "c125",
+        "id": "c1",
         "name": "Kathy Bates",
         "character": "Madeline Matlock",
         "image": "https://filmmakinesi.to/uploads/oyuncular/kathy-bates.jpg-thumb-detay.webp"
       },
       {
-        "id": "c126",
+        "id": "c2",
         "name": "Skye P. Marshall",
         "character": "Olympia Lawrence",
         "image": "https://filmmakinesi.to/uploads/oyuncular/skye-p-marshall.jpg-thumb-detay.webp"
       },
       {
-        "id": "c127",
+        "id": "c3",
         "name": "Jason Ritter",
         "character": "Julian Markston",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jason-ritter.jpg-thumb-detay.webp"
       },
       {
-        "id": "c128",
+        "id": "c4",
         "name": "David Del Rio",
         "character": "Billy Martinez",
         "image": "https://filmmakinesi.to/uploads/oyuncular/david-del-rio.jpg-thumb-detay.webp"
@@ -1154,7 +1282,11 @@
   {
     "id": "33",
     "title": "Sherlock",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 9.0,
     "seasons": "4 Sezon",
     "year": "2010",
@@ -1162,25 +1294,25 @@
     "description": "Sir Arthur Conan Doyle'un efsanevi dedektifi Sherlock Holmes, alışılmadık bir yorumla günümüze taşınıyor. Benedict Cumberbatch'in hayat verdiği Sherlock, çağımızın teknolojik nimetlerinden faydalanarak, cep telefonu ve internet sitesi gibi modern araçları kullanıyor. Ancak, zekası ve tuhaflıklarıyla klasik Sherlock ruhunu korumayı başarıyor. Doctor Who’nun baş yazarlarının kaleminden çıkan bu mini dizide, Sherlock’un sadık yardımcısı Dr. Watson rolünde, Bir Otostopçunun Galaksi Rehberi ve Hot Fuzz’dan tanıdığımız Martin Freeman karşımıza çıkıyor. Bu yeni yorum, dünyanın en ünlü dedektifini hem geleneksel hem de modern bir perspektiften izlememizi sağlıyor.",
     "cast": [
       {
-        "id": "c129",
+        "id": "c1",
         "name": "Benedict Cumberbatch",
         "character": "Sherlock Holmes",
         "image": "https://filmmakinesi.to/uploads/oyuncular/benedict-cumberbatch.jpg-thumb-detay.webp"
       },
       {
-        "id": "c130",
+        "id": "c2",
         "name": "Louise Brealey",
         "character": "Molly Hooper",
         "image": "https://filmmakinesi.to/uploads/oyuncular/louise-brealey.jpg-thumb-detay.webp"
       },
       {
-        "id": "c131",
+        "id": "c3",
         "name": "Una Stubbs",
         "character": "Mrs. Hudson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/una-stubbs.jpg-thumb-detay.webp"
       },
       {
-        "id": "c132",
+        "id": "c4",
         "name": "Rupert Graves",
         "character": "DI Lestrade",
         "image": "https://filmmakinesi.to/uploads/oyuncular/rupert-graves.jpg-thumb-detay.webp"
@@ -1190,7 +1322,11 @@
   {
     "id": "34",
     "title": "Monsieur Spade",
-    "genres": ["Gerilim", "Dram", "Suç"],
+    "genres": [
+      "Gerilim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.8,
     "seasons": "1 Sezon",
     "year": "2024",
@@ -1198,25 +1334,25 @@
     "description": "Yıl 1963. Efsanevi Dedektif Sam Spade, San Francisco'daki hareketli dedektiflik kariyerinden uzaklaşarak Güney Fransa'nın Bozouls kasabasında emekliliğin keyfini sürmektedir. Ancak huzurlu yaşamı, eski bir düşmanının geri döneceği dedikodularıyla altüst olur. Yerel bir manastırda altı rahibenin vahşice öldürülmesiyle kasaba derin bir yasa boğulurken, ortaya çıkan sırlar ve yeni ipuçları olayın seyrini değiştirir. Spade, bu cinayetlerin, olağanüstü güçlere sahip olduğu söylenen gizemli bir çocukla bağlantılı olduğunu keşfeder.",
     "cast": [
       {
-        "id": "c133",
+        "id": "c1",
         "name": "Clive Owen",
         "character": "Sam Spade",
         "image": "https://filmmakinesi.to/uploads/oyuncular/clive-owen.jpg-thumb-detay.webp"
       },
       {
-        "id": "c134",
+        "id": "c2",
         "name": "Cara Bossom",
         "character": "Teresa",
         "image": "https://filmmakinesi.to/uploads/oyuncular/cara-bossom.jpg-thumb-detay.webp"
       },
       {
-        "id": "c135",
+        "id": "c3",
         "name": "Denis Menochet",
         "character": "Chief Patrice",
         "image": "https://filmmakinesi.to/uploads/oyuncular/denis-mnochet.jpg-thumb-detay.webp"
       },
       {
-        "id": "c136",
+        "id": "c4",
         "name": "Louise Bourgoin",
         "character": "Marguerite",
         "image": "https://filmmakinesi.to/uploads/oyuncular/louise-bourgoin.jpg-thumb-detay.webp"
@@ -1226,7 +1362,11 @@
   {
     "id": "35",
     "title": "Will Trent",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.7,
     "seasons": "4 Sezon",
     "year": "2023",
@@ -1234,25 +1374,25 @@
     "description": "\"Will Trent\" dizisi, Georgia Soruşturma Bürosu'ndan (GBI) Özel Ajan Will Trent'in (Ramón Rodriguez) hayatını konu alıyor. Bebekken terk edilen Trent, Atlanta'nın yoğun koruyucu aile sisteminde zorlu bir çocukluk dönemi geçirmiştir. Şimdi ise bu deneyimlerinden edindiği eşsiz bakış açısını, kimsenin onun yaşadığı gibi terk edilmemesi için kullanmaya kararlıdır ve GBI'deki en yüksek çözüm oranına sahiptir. Angie karakterini canlandıran Christensen ise Atlanta Polis Departmanı'nda görev yapan tecrübeli bir dedektiftir. Polisliğin zorlu dünyasına rağmen espri anlayışını koruyan Angie, Will ile karmaşık bir ilişki içindedir. İkisi de aynı koruyucu aile grubunda büyümüş ve birbirlerine hep destek olmuşlardır. Ancak Angie, bağımlılık sorunlarıyla başa çıkmaya çalışmakta ve çocukluğunun karanlık travmalarını henüz tam olarak aşamamıştır.",
     "cast": [
       {
-        "id": "c137",
+        "id": "c1",
         "name": "Ramon Rodriguez",
         "character": "Will Trent",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ramn-rodrguez.jpg-thumb-detay.webp"
       },
       {
-        "id": "c138",
+        "id": "c2",
         "name": "Erika Christensen",
         "character": "Angie Polaski",
         "image": "https://filmmakinesi.to/uploads/oyuncular/erika-christensen.jpg-thumb-detay.webp"
       },
       {
-        "id": "c139",
+        "id": "c3",
         "name": "Iantha Richardson",
         "character": "Faith Mitchell",
         "image": "https://filmmakinesi.to/uploads/oyuncular/iantha-richardson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c140",
+        "id": "c4",
         "name": "Jake McLaughlin",
         "character": "Michael Ormewood",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jake-mclaughlin.jpg-thumb-detay.webp"
@@ -1262,7 +1402,11 @@
   {
     "id": "36",
     "title": "Tracker",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.2,
     "seasons": "4 Sezon",
     "year": "2024",
@@ -1270,25 +1414,25 @@
     "description": "Hayatta kalma yetenekleri gelişmiş olan yalnız kurt Colter Shaw, ödül avcısı olarak ülkenin dört bir yanını gezer. Bu yolculuk sırasında, dağılmış ailesiyle olan sorunlarını çözmeye çalışırken, bir yandan da vatandaşların yardımına koşarak çeşitli gizemleri aydınlatır ve adalete katkıda bulunur.",
     "cast": [
       {
-        "id": "c141",
+        "id": "c1",
         "name": "Justin Hartley",
         "character": "Colter Shaw",
         "image": "https://filmmakinesi.to/uploads/oyuncular/justin-hartley.jpg-thumb-detay.webp"
       },
       {
-        "id": "c142",
+        "id": "c2",
         "name": "Abby McEnany",
         "character": "Velma Bruin",
         "image": "https://filmmakinesi.to/uploads/oyuncular/abby-mcenany.jpg-thumb-detay.webp"
       },
       {
-        "id": "c143",
+        "id": "c3",
         "name": "Eric Graise",
         "character": "Bobby Exley",
         "image": "https://filmmakinesi.to/uploads/oyuncular/eric-graise.jpg-thumb-detay.webp"
       },
       {
-        "id": "c144",
+        "id": "c4",
         "name": "Fiona Rene",
         "character": "Reenie Greene",
         "image": "https://filmmakinesi.to/uploads/oyuncular/fiona-rene.jpg-thumb-detay.webp"
@@ -1298,7 +1442,11 @@
   {
     "id": "37",
     "title": "NCIS: Origins",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.6,
     "seasons": "3 Sezon",
     "year": "2024",
@@ -1306,25 +1454,25 @@
     "description": "1991 yılında, NCIS olaylarının yıllar öncesinde, Leroy Jethro Gibbs, kariyerine yeni atanmış bir özel ajan olarak başlar. NCIS'in Camp Pendleton'daki yeni ofisinde, efsanevi NCIS ajanı Mike Franks tarafından yönetilen sert ve dağınık bir ekibin parçası olur. Gibbs, burada kendi yerini bulmaya çalışırken, zorlu ve tehlikelerle dolu görevlerle karşılaşır.",
     "cast": [
       {
-        "id": "c145",
+        "id": "c1",
         "name": "Austin Stowell",
         "character": "Leroy Jethro",
         "image": "https://filmmakinesi.to/uploads/oyuncular/austin-stowell.jpg-thumb-detay.webp"
       },
       {
-        "id": "c146",
+        "id": "c2",
         "name": "Kyle Schmid",
         "character": "Mike Franks",
         "image": "https://filmmakinesi.to/uploads/oyuncular/kyle-schmid.jpg-thumb-detay.webp"
       },
       {
-        "id": "c147",
+        "id": "c3",
         "name": "Mariel Molino",
         "character": "Lala Dominguez",
         "image": "https://filmmakinesi.to/uploads/oyuncular/mariel-molino.jpg-thumb-detay.webp"
       },
       {
-        "id": "c148",
+        "id": "c4",
         "name": "Tyla Abercrumbie",
         "character": "Marry Jo Sullivan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/tyla-abercrumbie.jpg-thumb-detay.webp"
@@ -1334,7 +1482,11 @@
   {
     "id": "38",
     "title": "Dexter: Original Sin",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 8.1,
     "seasons": "1 Sezon",
     "year": "2024",
@@ -1342,25 +1494,25 @@
     "description": "Dexter: Original Sin, genç Dexter Morgan'ın intikam arayışının seri katile dönüşmesini ele alıyor. 1991'de Miami'de geçen hikayede, Dexter kendisini cinayet işleme sınırında bulan bir öğrencidir. Kan dökme arzusu dayanılmaz bir hale geldiğinde, üvey babası Harry'nin yanında teselli ve anlayış bulur. Harry, ona yalnızca ölmeyi hak eden kişileri hedef alması gerektiğini öğreterek kurallar koyar. Yakında Miami Polis Departmanı'nda adli patoloji stajına başlayacak olan Dexter, bu yeni kazandığı yetenekleri yakalanmadan nasıl kullanacağını öğrenmek zorundadır.",
     "cast": [
       {
-        "id": "c149",
+        "id": "c1",
         "name": "Patrick Gibson",
         "character": "Dexter Morgan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/patrick-gibson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c150",
+        "id": "c2",
         "name": "Christian Slater",
         "character": "Harry Morgan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/christian-slater.jpg-thumb-detay.webp"
       },
       {
-        "id": "c151",
+        "id": "c3",
         "name": "Molly Brown",
         "character": "Debra Morgan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/molly-brown.jpg-thumb-detay.webp"
       },
       {
-        "id": "c152",
+        "id": "c4",
         "name": "Christian Milian",
         "character": "Dt. Maria LaGuerta",
         "image": "https://filmmakinesi.to/uploads/oyuncular/christina-milian.jpg-thumb-detay.webp"
@@ -1370,7 +1522,11 @@
   {
     "id": "39",
     "title": "Wednesday",
-    "genres": ["Komedi", "Fantastik", "Suç"],
+    "genres": [
+      "Komedi",
+      "Fantastik",
+      "Suç"
+    ],
     "rating": 8.0,
     "seasons": "2 Sezon",
     "year": "2022",
@@ -1378,25 +1534,25 @@
     "description": "Tim Burton'ın eşsiz hayal gücünü yansıtan bu dizi, sekiz bölüm boyunca Addams Ailesi'nin ikonik kızı Wednesday Addams'ın Nevermore Akademisi'ndeki öğrencilik yıllarını ele alıyor. Wednesday, yeni keşfettiği medyumluk yeteneklerini geliştirirken, kasabada işlenen kanlı cinayetlerin ardındaki sır perdesini aralamaya çalışacak. Aynı zamanda, 25 yıl önce ailesinin karıştığı doğaüstü bir gizemi çözmeye çalışırken, okulda kurduğu karmaşık ilişkilerde de dengeyi bulmaya uğraşacak.",
     "cast": [
       {
-        "id": "c153",
+        "id": "c1",
         "name": "Jenna Ortega",
         "character": "Wednesday Addams",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jenna-ortega.jpg-thumb-detay.webp"
       },
       {
-        "id": "c154",
+        "id": "c2",
         "name": "Emma Myers",
         "character": "Enid Sinclair",
         "image": "https://filmmakinesi.to/uploads/oyuncular/emma-myers.jpg-thumb-detay.webp"
       },
       {
-        "id": "c155",
+        "id": "c3",
         "name": "Joy Sunday",
         "character": "Bianka Barclay",
         "image": "https://filmmakinesi.to/uploads/oyuncular/joy-sunday.jpg-thumb-detay.webp"
       },
       {
-        "id": "c156",
+        "id": "c4",
         "name": "Hunter Doohan",
         "character": "Tyler Galpin",
         "image": "https://filmmakinesi.to/uploads/oyuncular/hunter-doohan.jpg-thumb-detay.webp"
@@ -1406,7 +1562,11 @@
   {
     "id": "40",
     "title": "The Lincoln Lawyer",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.8,
     "seasons": "4 Sezon",
     "year": "2022",
@@ -1414,25 +1574,25 @@
     "description": "Güneşin Karanlığında, Mickey Haller adında, hukuk pratiğini klasik bir Lincoln Town Car'ın arka koltuğundan yürüten sıra dışı bir avukatın hikayesini anlatıyor. Mickey, eski ortağının ani ölümü üzerine onun hukuk firmasını devralmak ve karmaşık bir cinayet davasını üstlenmek zorunda kalır. İlk bakışta sıradan görünen bu dava, Mickey'i beklenmedik tehlikelerle yüzleşmeye iter ve olaylar düşündüğünden çok daha karmaşık bir hâl alır.",
     "cast": [
       {
-        "id": "c157",
+        "id": "c1",
         "name": "Manuel Garcia-Rulfo",
         "character": "Mickey Haller",
         "image": "https://filmmakinesi.to/uploads/oyuncular/manuel-garcia-rulfo.jpg-thumb-detay.webp"
       },
       {
-        "id": "c158",
+        "id": "c2",
         "name": "Becki Newton",
         "character": "Lorna Crane",
         "image": "https://filmmakinesi.to/uploads/oyuncular/becki-newton.jpg-thumb-detay.webp"
       },
       {
-        "id": "c159",
+        "id": "c3",
         "name": "Angus Sampson",
         "character": "Cisco Wojciechowski",
         "image": "https://filmmakinesi.to/uploads/oyuncular/angus-sampson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c160",
+        "id": "c4",
         "name": "Jazz Raycole",
         "character": "Izzy Letts",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jazz-raycole.jpg-thumb-detay.webp"
@@ -1442,7 +1602,11 @@
   {
     "id": "41",
     "title": "Under The Banner of Heaven",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.5,
     "seasons": "1 Sezon",
     "year": "2022",
@@ -1450,25 +1614,25 @@
     "description": "\"Under the Banner of Heaven\", Jon Krakauer'ın 2003 tarihli kurgusal olmayan eserine dayanan bir dizi olarak karşımıza çıkıyor. Utah'ta geçen bu hikaye, derin bir inanç sahibi dedektifin, ürpertici bir cinayet soruşturması sırasında kendi inancını sorgulamak zorunda kalmasını anlatıyor. Olaylar, saygın bir Mormon ailesinin, inançlarına sıkı sıkıya bağlılıkları ve devlet otoritesine karşı besledikleri güvensizlik etrafında gelişiyor. Dizi, din, aile ve adalet kavramlarını sorgulayan sürükleyici bir anlatım sunuyor.",
     "cast": [
       {
-        "id": "c161",
+        "id": "c1",
         "name": "Andrew Garfield",
         "character": "DT. Jeb Pyre",
         "image": "https://filmmakinesi.to/uploads/oyuncular/andrew-garfield.jpg-thumb-detay.webp"
       },
       {
-        "id": "c162",
+        "id": "c2",
         "name": "Sam Worthington",
         "character": "Ron Lafferty",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sam-worthington.jpg-thumb-detay.webp"
       },
       {
-        "id": "c163",
+        "id": "c3",
         "name": "Daisy Edgar-Jones",
         "character": "Brenda Lafferty",
         "image": "https://filmmakinesi.to/uploads/oyuncular/daisy-edgar-jones.jpg-thumb-detay.webp"
       },
       {
-        "id": "c164",
+        "id": "c4",
         "name": "Denise Gough",
         "character": "Dianna Lafferty",
         "image": "https://filmmakinesi.to/uploads/oyuncular/denise-gough.jpg-thumb-detay.webp"
@@ -1478,7 +1642,11 @@
   {
     "id": "42",
     "title": "CIA",
-    "genres": ["Aksiyon", "Macera", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Macera",
+      "Suç"
+    ],
     "rating": 6.3,
     "seasons": "2 Sezon",
     "year": "2026",
@@ -1486,25 +1654,25 @@
     "description": "Kurallara sıkı sıkıya bağlı FBI Ajanı Bill Goodman, gizli bir CIA/FBI görev gücüne ödünç verildiğinde, gizemli ve asi CIA görevlisi Colin Glass ile ortak olmak zorunda kalır. İkili, New York'ta gizli operasyonlar yürütürken uluslararası komploları, terörist hücreleri ve jeopolitik sırları ortaya çıkarır. Bu zorlu görevde, hem birbirlerine güvenmeyi öğrenirler hem de karmaşık bir casusluk ağını çözmeye çalışırlar.",
     "cast": [
       {
-        "id": "c165",
+        "id": "c1",
         "name": "Tom Ellis",
         "character": "Golin Glass",
         "image": "https://filmmakinesi.to/uploads/oyuncular/tom-ellis.jpg-thumb-detay.webp"
       },
       {
-        "id": "c166",
+        "id": "c2",
         "name": "Natalee Linez",
         "character": "Gina Gosian",
         "image": "https://filmmakinesi.to/uploads/oyuncular/natalee-linez.jpg-thumb-detay.webp"
       },
       {
-        "id": "c167",
+        "id": "c3",
         "name": "Nick Gehlfuss",
         "character": "Bill Goodman",
         "image": "https://filmmakinesi.to/uploads/oyuncular/nick-gehlfuss.jpg-thumb-detay.webp"
       },
       {
-        "id": "c168",
+        "id": "c4",
         "name": "Necar Zadegan",
         "character": "Nikki Reynard",
         "image": "https://filmmakinesi.to/uploads/oyuncular/necar-zadegan.jpg-thumb-detay.webp"
@@ -1514,7 +1682,11 @@
   {
     "id": "43",
     "title": "Run Away",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.9,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -1522,25 +1694,25 @@
     "description": "Umutsuz bir baba, evden kaçan kızını bulma çabası içindeyken kendisini bir cinayet davasının ortasında bulur. Araştırmaları derinleştikçe, ailesini tamamen yıkabilecek sırlarla karşılaşır. Kızına ulaşma umuduyla çıktığı bu yolculuk, onu hiç beklemediği karanlık gerçeklerle yüzleşmeye zorlar. Baba, hem ailesini hem de kendi iç huzurunu koruyabilmek için zorlu bir mücadele vermek zorunda kalır.",
     "cast": [
       {
-        "id": "c169",
+        "id": "c1",
         "name": "Minnie Driver",
         "character": "Ingrid Greene",
         "image": "https://filmmakinesi.to/uploads/oyuncular/minnie-driver.jpg-thumb-detay.webp"
       },
       {
-        "id": "c170",
+        "id": "c2",
         "name": "Ruth Jones",
         "character": "Elena Ravenscroft",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ruth-jones.jpg-thumb-detay.webp"
       },
       {
-        "id": "c171",
+        "id": "c3",
         "name": "James Nesbitt",
         "character": "Simon Greene",
         "image": "https://filmmakinesi.to/uploads/oyuncular/james-nesbitt.jpg-thumb-detay.webp"
       },
       {
-        "id": "c172",
+        "id": "c4",
         "name": "Alfred Enoch",
         "character": "Isaac Fagbenle",
         "image": "https://filmmakinesi.to/uploads/oyuncular/alfred-enoch.jpg-thumb-detay.webp"
@@ -1550,7 +1722,11 @@
   {
     "id": "44",
     "title": "Monster",
-    "genres": ["Biyografi", "Dram", "Suç"],
+    "genres": [
+      "Biyografi",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.7,
     "seasons": "4 Sezon",
     "year": "2022",
@@ -1558,25 +1734,25 @@
     "description": "\"Monster: The Jeffrey Dahmer Story,\" 1970'lerden 1990'lara kadar 17 erkeği öldüren, onlara tecavüz eden ve bazılarını yiyen Jeffrey Dahmer'in hikayesini anlatıyor. Dizi, Dahmer'in \"temiz, iyi görünümlü beyaz bir adam\" olarak beyaz ayrıcalığından nasıl faydalandığını ve 1990 yılında tutuklanana kadar işlediği korkunç suçlardan nasıl hafif cezalarla sıyrıldığını gözler önüne seriyor. Dahmer'in dehşet verici suçlarını işlerken sistemin zayıflıklarından nasıl yararlandığına dair çarpıcı bir bakış sunuyor.",
     "cast": [
       {
-        "id": "c173",
+        "id": "c1",
         "name": "Evan Peters",
         "character": "Jeffrey Dahmer",
         "image": "https://filmmakinesi.to/uploads/oyuncular/evan-peters.jpg-thumb-detay.webp"
       },
       {
-        "id": "c174",
+        "id": "c2",
         "name": "Richard Jenkins",
         "character": "Lionel Dahmer",
         "image": "https://filmmakinesi.to/uploads/oyuncular/richard-jenkins.jpg-thumb-detay.webp"
       },
       {
-        "id": "c175",
+        "id": "c3",
         "name": "Molly Ringwald",
         "character": "Shari Dahmer",
         "image": "https://filmmakinesi.to/uploads/oyuncular/molly-ringwald.jpg-thumb-detay.webp"
       },
       {
-        "id": "c176",
+        "id": "c4",
         "name": "Cooper Koch",
         "character": "Erik Menendez",
         "image": "https://filmmakinesi.to/uploads/oyuncular/cooper-koch.jpg-thumb-detay.webp"
@@ -1586,7 +1762,11 @@
   {
     "id": "45",
     "title": "The Boys",
-    "genres": ["Aksiyon", "Komedi", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Komedi",
+      "Suç"
+    ],
     "rating": 8.5,
     "seasons": "5 Sezon",
     "year": "2019",
@@ -1594,25 +1774,25 @@
     "description": "\"The Boys\" sıradan süper kahraman hikayelerinden uzak, çarpıcı bir evrende geçiyor. Bu dizi, güçlerini ve popülaritelerini suistimal eden süper kahramanların dünyasını gözler önüne seriyor. Kendilerini adaleti sağlamaya adayan ve The Boys olarak bilinen bir grup cesur insan, bu yozlaşmış süper kahramanları durdurmak için tehlikelerle dolu bir maceraya atılıyor. Her biri birbirinden ilginç karakterlerin yer aldığı bu yapım, alışılmışın dışında bir süper kahraman anlatımı sunuyor.",
     "cast": [
       {
-        "id": "c177",
+        "id": "c1",
         "name": "Karl Urban",
         "character": "Billy Butcher",
         "image": "https://filmmakinesi.to/uploads/oyuncular/karl-urban.jpg-thumb-detay.webp"
       },
       {
-        "id": "c178",
+        "id": "c2",
         "name": "Jack Quaid",
         "character": "Hughie Campbell",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jack-quaid.jpg-thumb-detay.webp"
       },
       {
-        "id": "c179",
+        "id": "c3",
         "name": "Antony Starr",
         "character": "Homelander",
         "image": "https://filmmakinesi.to/uploads/oyuncular/antony-starr.jpg-thumb-detay.webp"
       },
       {
-        "id": "c180",
+        "id": "c4",
         "name": "Erin Moriarty",
         "character": "Starlight",
         "image": "https://filmmakinesi.to/uploads/oyuncular/erin-moriarty.jpg-thumb-detay.webp"
@@ -1622,7 +1802,11 @@
   {
     "id": "46",
     "title": "Dark Winds",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.7,
     "seasons": "4 Sezon",
     "year": "2022",
@@ -1630,25 +1814,25 @@
     "description": "Dark Winds, Navajo kabilesinden iki polis memuru olan Leephorn ve Chee'nin, çifte cinayet vakasını çözerken kendi manevi inançlarını sorgulamak zorunda kalışlarını anlatıyor. Bu süreçte, geleneksel değerleriyle yüzleşen ikili, hem içsel bir yolculuğa çıkıyor hem de adaletin peşinde koşuyor.",
     "cast": [
       {
-        "id": "c181",
+        "id": "c1",
         "name": "Zahn McClarnon",
         "character": "Joe Leaphorn",
         "image": "https://filmmakinesi.to/uploads/oyuncular/zahn-mcclarnon.jpg-thumb-detay.webp"
       },
       {
-        "id": "c182",
+        "id": "c2",
         "name": "Kiowa Gordon",
         "character": "Jim Chee",
         "image": "https://filmmakinesi.to/uploads/oyuncular/kiowa-gordon.jpg-thumb-detay.webp"
       },
       {
-        "id": "c183",
+        "id": "c3",
         "name": "Jessica Matten",
         "character": "Bernadette Manuelito",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jessica-matten.jpg-thumb-detay.webp"
       },
       {
-        "id": "c184",
+        "id": "c4",
         "name": "Deanna Allison",
         "character": "Emma Leaphorn",
         "image": "https://filmmakinesi.to/uploads/oyuncular/deanna-allison.jpg-thumb-detay.webp"
@@ -1658,7 +1842,11 @@
   {
     "id": "47",
     "title": "The Rookie",
-    "genres": ["Aksiyon", "Dram", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Suç"
+    ],
     "rating": 8.0,
     "seasons": "8 Sezon",
     "year": "2018",
@@ -1666,25 +1854,25 @@
     "description": "Kırklı yaşlarındaki John Nolan, küçük bir kasabada yaşamını sürdürmektedir ve en büyük hayali polis olmaktır. Geçirdiği ciddi bir kazanın ardından, hayallerinin peşinden gitmeye karar verir ve Los Angeles’a taşınır. Los Angeles Polis Departmanı’nda işe başlayan John, burada sadece mesleki zorluklarla değil, aynı zamanda orta yaş krizi gibi kişisel sorunlarla da mücadele etmek durumunda kalır.",
     "cast": [
       {
-        "id": "c185",
+        "id": "c1",
         "name": "Nathan Fillion",
         "character": "John Nolan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/nathan-fillion.jpg-thumb-detay.webp"
       },
       {
-        "id": "c186",
+        "id": "c2",
         "name": "Melissa O'Neil",
         "character": "Lucy Chen",
         "image": "https://filmmakinesi.to/uploads/oyuncular/melissa-oneil.jpg-thumb-detay.webp"
       },
       {
-        "id": "c187",
+        "id": "c3",
         "name": "Alyssa Diaz",
         "character": "Angela Lopez",
         "image": "https://filmmakinesi.to/uploads/oyuncular/alyssa-diaz.jpg-thumb-detay.webp"
       },
       {
-        "id": "c188",
+        "id": "c4",
         "name": "Eric Winter",
         "character": "Tim Bradford",
         "image": "https://filmmakinesi.to/uploads/oyuncular/eric-winter.jpg-thumb-detay.webp"
@@ -1694,7 +1882,11 @@
   {
     "id": "48",
     "title": "Chicago Justice",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.8,
     "seasons": "1 Sezon",
     "year": "2017",
@@ -1702,25 +1894,25 @@
     "description": "\"Chicago Justice\", cesur ve kararlı bir şekilde adaleti sağlamak için çalışan savcılar, avukatlar ve müfettişlerden oluşan bir ekibin hikayesini anlatıyor. Devletin bu azimli personeli, hukuk sisteminin zorlu ve karmaşık yollarında adaleti sağlamak için mücadele ediyor.",
     "cast": [
       {
-        "id": "c189",
+        "id": "c1",
         "name": "Philip Winchester",
         "character": "Peter Stone",
         "image": "https://filmmakinesi.to/uploads/oyuncular/philip-winchester.jpg-thumb-detay.webp"
       },
       {
-        "id": "c190",
+        "id": "c2",
         "name": "Jon Seda",
         "character": "Antonio Dawson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jon-seda.jpg-thumb-detay.webp"
       },
       {
-        "id": "c191",
+        "id": "c3",
         "name": "Joelle Carter",
         "character": "Laura Nagel",
         "image": "https://filmmakinesi.to/uploads/oyuncular/joelle-carter.jpg-thumb-detay.webp"
       },
       {
-        "id": "c192",
+        "id": "c4",
         "name": "Monica Barbaro",
         "character": "Anna Valdez",
         "image": "https://filmmakinesi.to/uploads/oyuncular/monica-barbaro.jpg-thumb-detay.webp"
@@ -1730,7 +1922,11 @@
   {
     "id": "49",
     "title": "iZombie",
-    "genres": ["Komedi", "Dram", "Suç"],
+    "genres": [
+      "Komedi",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.8,
     "seasons": "5 Sezon",
     "year": "2015",
@@ -1738,25 +1934,25 @@
     "description": "Tıp öğrencisi iken zombiye dönüşen Liv, insanlığını yitirmemek için adli tıpta çalışmaya başlar, böylece beyinlere erişimi olur. Ancak yediği her beyin, ona cesedin anılarını da getirir. Bu yeteneği, çözülememiş cinayetlere ışık tutmak için kullanmaya karar veren Liv, patronu ve bir dedektifin desteğiyle suçları çözmeye girişir. DC Comics'in iZombie adlı çizgi romanından uyarlanan dizi, Veronica Mars'ın yapımcıları tarafından hayata geçirilmiştir.",
     "cast": [
       {
-        "id": "c193",
+        "id": "c1",
         "name": "Rose Mclver",
         "character": "Olivia Moore",
         "image": "https://filmmakinesi.to/uploads/oyuncular/rose-mciver.jpg-thumb-detay.webp"
       },
       {
-        "id": "c194",
+        "id": "c2",
         "name": "Malcolm Goodwin",
         "character": "Clive Babineaux",
         "image": "https://filmmakinesi.to/uploads/oyuncular/malcolm-goodwin.jpg-thumb-detay.webp"
       },
       {
-        "id": "c195",
+        "id": "c3",
         "name": "Robert Buckley",
         "character": "Major Lilywhite",
         "image": "https://filmmakinesi.to/uploads/oyuncular/robert-buckley.jpg-thumb-detay.webp"
       },
       {
-        "id": "c196",
+        "id": "c4",
         "name": "Rahul Kohli",
         "character": "Ravi Chakrabarti",
         "image": "https://filmmakinesi.to/uploads/oyuncular/rahul-kohli.jpg-thumb-detay.webp"
@@ -1766,7 +1962,11 @@
   {
     "id": "50",
     "title": "The Outsider",
-    "genres": ["Korku", "Dram", "Suç"],
+    "genres": [
+      "Korku",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.6,
     "seasons": "1 Sezon",
     "year": "2020",
@@ -1774,25 +1974,25 @@
     "description": "Flint City'de 11 yaşındaki bir çocuğun vahşice katledilmiş bedeni bir parkta bulunur. Tanıklar ve cesetten alınan parmak izleri, kentin en saygın kişilerinden biri olan Terry Maitland'a işaret etmektedir. Terry, Küçükler Ligi koçu, İngilizce öğretmeni, iyi bir eş ve iki kız çocuğu babasıdır. Dedektif Ralph Anderson, Terry'yi halkın önünde tutuklayarak soruşturmayı üstlenir. Terry, suçsuz olduğunu vurgulasa da dava aleyhinde gelişir. Ancak, araştırma derinleştikçe ortaya çıkan gerçekler ve Terry'nin olay gecesine dair anlattıkları, davanın seyrini tamamen değiştirir.",
     "cast": [
       {
-        "id": "c197",
+        "id": "c1",
         "name": "Ben Mendelsohn",
         "character": "Ralph Anderson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ben-mendelsohn.jpg-thumb-detay.webp"
       },
       {
-        "id": "c198",
+        "id": "c2",
         "name": "Cynthia Erivo",
         "character": "Holly Gibney",
         "image": "https://filmmakinesi.to/uploads/oyuncular/cynthia-erivo.jpg-thumb-detay.webp"
       },
       {
-        "id": "c199",
+        "id": "c3",
         "name": "Bill Camp",
         "character": "Howard Salomon",
         "image": "https://filmmakinesi.to/uploads/oyuncular/bill-camp.jpg-thumb-detay.webp"
       },
       {
-        "id": "c200",
+        "id": "c4",
         "name": "Jeremy Bobb",
         "character": "Alec Pelley",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jeremy-bobb.jpg-thumb-detay.webp"
@@ -1802,7 +2002,11 @@
   {
     "id": "51",
     "title": "FBI: Most Wanted",
-    "genres": ["Aksiyon", "Macera", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Macera",
+      "Suç"
+    ],
     "rating": 6.9,
     "seasons": "1 Sezon",
     "year": "2020",
@@ -1810,25 +2014,25 @@
     "description": "FBI'ın en çok arananlar listesindeki suçluları bulup yakalamak amacıyla özel bir birim oluşturulur. Julian McMahon'un canlandırdığı Jess LaCroix'un liderliğindeki ekip, uzun süredir izini kaybettiren suçluları adaletin karşısına çıkarmak için zorlu bir mücadeleye atılır.",
     "cast": [
       {
-        "id": "c201",
+        "id": "c1",
         "name": "Roxy Sternberg",
         "character": "FBI SA Sherly Barnes",
         "image": "https://filmmakinesi.to/uploads/oyuncular/roxy-sternberg.jpg-thumb-detay.webp"
       },
       {
-        "id": "c202",
+        "id": "c2",
         "name": "Keisha Castle-Hughes",
         "character": "FBI SA Hana Gibson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/keisha-castle-hughes.jpg-thumb-detay.webp"
       },
       {
-        "id": "c203",
+        "id": "c3",
         "name": "Dylan McDermott",
         "character": "FBI SSA Remy Scott",
         "image": "https://filmmakinesi.to/uploads/oyuncular/dylan-mcdermott.jpg-thumb-detay.webp"
       },
       {
-        "id": "c204",
+        "id": "c4",
         "name": "Edwin Hodge",
         "character": "FBI SA Ray Cannon",
         "image": "https://filmmakinesi.to/uploads/oyuncular/edwin-hodge.jpg-thumb-detay.webp"
@@ -1838,7 +2042,11 @@
   {
     "id": "52",
     "title": "Walker",
-    "genres": ["Aksiyon", "Dram", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.2,
     "seasons": "4 Sezon",
     "year": "2021",
@@ -1846,25 +2054,25 @@
     "description": "Cordell Walker, iki çocuk babası ve dul bir adam olarak, yüksek profilli bir davada iki yıllık gizli görevinin ardından Austin'e evine geri döner. Ancak döndüğünde, çözmesi gereken birçok mesele olduğunu anlar. Texas Rangers ekibinde görev yapan nadir kadınlardan biri, Walker'ın yeni ortağı olarak göreve başlar ve birlikte zorlu görevlerin üstesinden gelmeye çalışırlar.",
     "cast": [
       {
-        "id": "c205",
+        "id": "c1",
         "name": "Jared Padalecki",
         "character": "Cordel Walker",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jared-padalecki.jpg-thumb-detay.webp"
       },
       {
-        "id": "c206",
+        "id": "c2",
         "name": "Molly Hogan",
         "character": "Abeline Walker",
         "image": "https://filmmakinesi.to/uploads/oyuncular/molly-hagan.jpg-thumb-detay.webp"
       },
       {
-        "id": "c207",
+        "id": "c3",
         "name": "Keegan Allen",
         "character": "Liam Walker",
         "image": "https://filmmakinesi.to/uploads/oyuncular/keegan-allen.jpg-thumb-detay.webp"
       },
       {
-        "id": "c208",
+        "id": "c4",
         "name": "Violet Brinson",
         "character": "Stella Walker",
         "image": "https://filmmakinesi.to/uploads/oyuncular/violet-brinson.jpg-thumb-detay.webp"
@@ -1874,7 +2082,11 @@
   {
     "id": "53",
     "title": "Deception",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.4,
     "seasons": "1 Sezon",
     "year": "2018",
@@ -1882,25 +2094,25 @@
     "description": "Ünlü illüzyonist Cameron Black’in (Cutmore-Scott) kariyeri, adının bir skandala karışmasıyla tehlikeye girer ve suçlu durumuna düşer. Ancak FBI, Cameron'a bir fırsat sunar: Hayatının karşılığında, ajanların suçluları yakalamasına ya da onların kullandığı yöntemleri boşa çıkarmasına yardımcı olacak icatlar geliştirmesini isterler. Bu teklifi kabul eden Cameron, sahne sanatındaki yeteneklerini suçluları yakalamakta kullanan özel bir danışman olarak çalışmaya başlar.",
     "cast": [
       {
-        "id": "c209",
+        "id": "c1",
         "name": "Jack Cutmore-Scott",
         "character": "Cameron Black",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jack-cutmore-scott.jpg-thumb-detay.webp"
       },
       {
-        "id": "c210",
+        "id": "c2",
         "name": "Ilfenesh Hadera",
         "character": "Kay Daniels",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ilfenesh-hadera.jpg-thumb-detay.webp"
       },
       {
-        "id": "c211",
+        "id": "c3",
         "name": "Lenora Circhlow",
         "character": "Dina Clark",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lenora-crichlow.jpg-thumb-detay.webp"
       },
       {
-        "id": "c212",
+        "id": "c4",
         "name": "Amaury Nolasco",
         "character": "FBI Agent Mike",
         "image": "https://filmmakinesi.to/uploads/oyuncular/amaury-nolasco.jpg-thumb-detay.webp"
@@ -1910,7 +2122,11 @@
   {
     "id": "54",
     "title": "Turner & Hooch",
-    "genres": ["Komedi", "Dram", "Suç"],
+    "genres": [
+      "Komedi",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.6,
     "seasons": "1 Sezon",
     "year": "2021",
@@ -1918,25 +2134,25 @@
     "description": "Hırslı ve kuralcı bir ABD Marshallı olan Scott Turner, beklenmedik bir şekilde büyük ve yaramaz bir köpeği miras alır. Başlangıçta bu durumdan hoşnutsuz olan Turner, zamanla bu asi köpeğin, düşündüğünden çok daha fazla ihtiyaç duyduğu bir ortak olduğunu fark eder. İkili, beklenmedik bir dostluğun temellerini atarken, Turner'ın hayatı da kökten değişir.",
     "cast": [
       {
-        "id": "c213",
+        "id": "c1",
         "name": "Josh Peck",
         "character": "Scott Turner",
         "image": "https://filmmakinesi.to/uploads/oyuncular/josh-peck.jpg-thumb-detay.webp"
       },
       {
-        "id": "c214",
+        "id": "c2",
         "name": "Lyndsy Fonseca",
         "character": "Laura Turner",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lyndsy-fonseca.jpg-thumb-detay.webp"
       },
       {
-        "id": "c215",
+        "id": "c3",
         "name": "Carra Patterson",
         "character": "Jessica Baxter",
         "image": "https://filmmakinesi.to/uploads/oyuncular/carra-patterson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c216",
+        "id": "c4",
         "name": "Vanessa Lengies",
         "character": "Erica Mounir",
         "image": "https://filmmakinesi.to/uploads/oyuncular/vanessa-lengies.jpg-thumb-detay.webp"
@@ -1946,7 +2162,11 @@
   {
     "id": "55",
     "title": "Take Two",
-    "genres": ["Komedi", "Dram", "Suç"],
+    "genres": [
+      "Komedi",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.1,
     "seasons": "1 Sezon",
     "year": "2018",
@@ -1954,25 +2174,25 @@
     "description": "Sam Swift, popüler bir polis dizisinin eski yıldızı olarak tanınmaktadır. Rehabilitasyon sürecini tamamladıktan sonra kariyerinde yeni bir başlangıç yapmaya hazırlanan Sam, gelen ilk iş fırsatını değerlendirmek için belirli bir süre özel bir dedektifle çalışmak zorundadır. Avukatının yardımıyla, Sam kendini dedektif Eddie'nin yanında bulur. Sam, oyunculuk yetenekleri ve televizyon dizisindeki deneyimi sayesinde işe hızla uyum sağlar ve ilk davasında becerilerini kanıtlar. Sam'in şöhreti hızla yayılır ve Eddie, müşterilerden Sam'le birlikte çalışmaları şartıyla iş teklifleri almaya başlar. Böylece Sam, gerçek hayatında da bir özel dedektif olarak görev yapmaya başlar.",
     "cast": [
       {
-        "id": "c217",
+        "id": "c1",
         "name": "Eddie Cibrian",
         "character": "Eddie Valetik",
         "image": "https://filmmakinesi.to/uploads/oyuncular/eddie-cibrian.jpg-thumb-detay.webp"
       },
       {
-        "id": "c218",
+        "id": "c2",
         "name": "Rachel Bilson",
         "character": "Sam Swift",
         "image": "https://filmmakinesi.to/uploads/oyuncular/rachel-bilson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c219",
+        "id": "c3",
         "name": "Xavi de Guzman",
         "character": "Berto Vasquez",
         "image": "https://filmmakinesi.to/uploads/oyuncular/xavier-de-guzman.jpg-thumb-detay.webp"
       },
       {
-        "id": "c220",
+        "id": "c4",
         "name": "Alice Lee",
         "character": "Monica",
         "image": "https://filmmakinesi.to/uploads/oyuncular/alice-lee-luk-yu.jpg-thumb-detay.webp"
@@ -1982,7 +2202,11 @@
   {
     "id": "56",
     "title": "Shades of Blue",
-    "genres": ["Aksiyon", "Dram", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.0,
     "seasons": "3 Sezon",
     "year": "2016",
@@ -1990,25 +2214,25 @@
     "description": "Harlee McCord, FBI'ın yolsuzlukla mücadele biriminde çalışmaya başlayan bir ajan olarak hem kariyerine hem de ailesine odaklanmak zorundadır. Tek başına çocuk büyüten bir anne olan McCord, gizli görevini sürdürürken ailesi ile iş hayatı arasında hassas bir denge kurmalıdır.",
     "cast": [
       {
-        "id": "c221",
+        "id": "c1",
         "name": "Jeniffer Lopes",
         "character": "Det. Harlee Santos",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jennifer-lopez.jpg-thumb-detay.webp"
       },
       {
-        "id": "c222",
+        "id": "c2",
         "name": "Ray Liotta",
         "character": "Lt. Matt Wozniak",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ray-liotta.jpg-thumb-detay.webp"
       },
       {
-        "id": "c223",
+        "id": "c3",
         "name": "Drea de Matteo",
         "character": "Tess Nazario",
         "image": "https://filmmakinesi.to/uploads/oyuncular/drea-de-matteo.jpg-thumb-detay.webp"
       },
       {
-        "id": "c224",
+        "id": "c4",
         "name": "Sarah Jeffery",
         "character": "Cristina Santos",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sarah-jeffery.jpg-thumb-detay.webp"
@@ -2018,7 +2242,11 @@
   {
     "id": "57",
     "title": "The Enemy Within",
-    "genres": ["Gerilim", "Dram", "Suç"],
+    "genres": [
+      "Gerilim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.1,
     "seasons": "1 Sezon",
     "year": "2019",
@@ -2026,25 +2254,25 @@
     "description": "Erica Shepherd, geçmişte CIA için çalışmış, ancak şimdi vatan haini olarak damgalanmış ve yüksek güvenlikli bir hapishanede cezalandırılan bir kişidir. Halk tarafından nefret edilen Erica, ülkeye karşı tehdit oluşturan ve yakalanması zor suçluların varlığı nedeniyle yeniden gündeme gelir. FBI ajanı Will Keaton, bu suçluları yakalayabilmek için onların zihniyetine yakın birine ihtiyaç duyar. Bu amaçla, Erica ile işbirliği yaparak FBI için çalışmasını sağlar ve hapishaneden çıkarılır. Erica, özgürlüğü karşılığında suçluların izini sürmek için uzmanlığını kullanmaya başlar.",
     "cast": [
       {
-        "id": "c225",
+        "id": "c1",
         "name": "Jennifer Carpenter",
         "character": "Erica Shepherd",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jennifer-carpenter.jpg-thumb-detay.webp"
       },
       {
-        "id": "c226",
+        "id": "c2",
         "name": "Morris Chestnut",
         "character": "Will Keaton",
         "image": "https://filmmakinesi.to/uploads/oyuncular/morris-chestnut.jpg-thumb-detay.webp"
       },
       {
-        "id": "c227",
+        "id": "c3",
         "name": "Raza Jaffrey",
         "character": "Daniel Zain",
         "image": "https://filmmakinesi.to/uploads/oyuncular/raza-jaffrey.jpg-thumb-detay.webp"
       },
       {
-        "id": "c228",
+        "id": "c4",
         "name": "Kelli Garner",
         "character": "Kate Ryan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/kelli-garner.jpg-thumb-detay.webp"
@@ -2054,7 +2282,11 @@
   {
     "id": "58",
     "title": "Nemesis",
-    "genres": ["Aksiyon", "Dram", "Suç"],
+    "genres": [
+      "Aksiyon",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.1,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -2062,25 +2294,25 @@
     "description": "Los Angeles'ın yeraltı dünyasının nabzını tutan, azılı bir hırsız çetesinin lideri, şehri saran bir dizi ustaca soygunla emniyet güçlerini adeta alaya almaktadır. Bu cüretkâr eylemlerin peşine düşen, görevine tutkuyla bağlı ve amansız bir dedektif, hırsızın her adımını titizlikle takip ederek onu köşeye sıkıştırmaya yemin eder. Zekice planlanmış stratejiler ve nefes kesen kovalamacalarla dolu bu kedi-fare oyununda, iki usta zihin karşı karşıya gelirken, Los Angeles sokakları amansız bir mücadeleye sahne olacaktır. Nihayetinde, bu çetin rekabette yalnızca biri galip gelebilecektir.",
     "cast": [
       {
-        "id": "c229",
+        "id": "c1",
         "name": "Matthew Law",
         "character": "Isaiah Stiles",
         "image": "https://filmmakinesi.to/uploads/oyuncular/matthew-law.jpg-thumb-detay.webp"
       },
       {
-        "id": "c230",
+        "id": "c2",
         "name": "Y'Lan Noel",
         "character": "Coltrane Wilder",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ylan-noel.jpg-thumb-detay.webp"
       },
       {
-        "id": "c231",
+        "id": "c3",
         "name": "Cleopatra Coleman",
         "character": "Ebomy Wilder",
         "image": "https://filmmakinesi.to/uploads/oyuncular/cleopatra-coleman.jpg-thumb-detay.webp"
       },
       {
-        "id": "c232",
+        "id": "c4",
         "name": "Tre Hale",
         "character": "Darren Stroman",
         "image": "https://filmmakinesi.to/uploads/oyuncular/tre-hale.jpg-thumb-detay.webp"
@@ -2090,7 +2322,11 @@
   {
     "id": "59",
     "title": "Cape Fear",
-    "genres": ["Gerilim", "Dram", "Suç"],
+    "genres": [
+      "Gerilim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.7,
     "seasons": "1 Sezon",
     "year": "2026",
@@ -2098,25 +2334,25 @@
     "description": "Hukukun çetin yollarında başarıyla yürüyen, evlilikleriyle de adeta örnek teşkil eden bir çiftin, geçmişin gölgeleriyle sınanışı dramatik bir dönemeçle başlıyor. Yıllar önce adaletin pençesine teslim ettikleri azılı bir katilin demir parmaklıklar arasından sıyrılışı, sanılanın aksine bitmemiş bir hesabın başlangıcıdır. Şimdi, kariyerlerinin zirvesinde, huzurlu bir yaşam süren bu iki avukat, adaletin yeniden tecelli etmesi için değil, hayatta kalmak için mücadele etmek zorunda kalacakları amansız bir fırtınanın eşiğindedir.",
     "cast": [
       {
-        "id": "c233",
+        "id": "c1",
         "name": "Javier Bardem",
         "character": "Max Cady",
         "image": "https://filmmakinesi.to/uploads/oyuncular/javier-bardem.jpg-thumb-detay.webp"
       },
       {
-        "id": "c234",
+        "id": "c2",
         "name": "Amy Adams",
         "character": "Anna Bowden",
         "image": "https://filmmakinesi.to/uploads/oyuncular/amy-adams.jpg-thumb-detay.webp"
       },
       {
-        "id": "c235",
+        "id": "c3",
         "name": "Patrick Wilson",
         "character": "Tom Bowden",
         "image": "https://filmmakinesi.to/uploads/oyuncular/patrick-wilson.jpg-thumb-detay.webp"
       },
       {
-        "id": "c236",
+        "id": "c4",
         "name": "CCH Pounder",
         "character": "Noa Toussaint",
         "image": "https://filmmakinesi.to/uploads/oyuncular/cch-pounder.jpg-thumb-detay.webp"
@@ -2126,7 +2362,11 @@
   {
     "id": "60",
     "title": "Elementary",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.9,
     "seasons": "7 Sezon",
     "year": "2012",
@@ -2134,25 +2374,25 @@
     "description": "ELEMENTARY dizisinde, Jonny Lee Miller'ın canlandırdığı Sherlock Holmes, Londra'daki itibarını kaybettikten sonra Manhattan'a gelir ve burada zengin babasının zoruyla Dr. Joan Watson (Lucy Liu) ile yaşamaya başlar. Watson, eski bir cerrah olarak, Sherlock'un polis danışmanı olarak çalıştığı New York'ta ona eşlik eder. Watson, Sherlock'un karmaşık dünyasında araştırmacı yanını keşfederken, Yüzbaşı Toby Gregson da Sherlock'un yeteneklerinden faydalanmak ister. İkilinin çözmesi gereken birçok zorlu dava vardır.",
     "cast": [
       {
-        "id": "c237",
+        "id": "c1",
         "name": "Jonny Lee Miller",
         "character": "Sherlock Holmes",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jonny-lee-miller.jpg-thumb-detay.webp"
       },
       {
-        "id": "c238",
+        "id": "c2",
         "name": "Lucy Liu",
         "character": "Dr. Joan Watson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lucy-liu.jpg-thumb-detay.webp"
       },
       {
-        "id": "c239",
+        "id": "c3",
         "name": "Jon Michael Hill",
         "character": "Dt. Marcus Bell",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jon-michael-hill.jpg-thumb-detay.webp"
       },
       {
-        "id": "c240",
+        "id": "c4",
         "name": "Aidan Quinn",
         "character": "Captain Thomas Gregson",
         "image": "https://filmmakinesi.to/uploads/oyuncular/aidan-quinn.jpg-thumb-detay.webp"
@@ -2162,7 +2402,11 @@
   {
     "id": "61",
     "title": "Grimm",
-    "genres": ["Fantastik", "Dram", "Suç"],
+    "genres": [
+      "Fantastik",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.9,
     "seasons": "6 Sezon",
     "year": "2011",
@@ -2170,25 +2414,25 @@
     "description": "Polis dedektifi Nick Burkhardt, Portland, Oregon'da cinayet masasında çalışırken, hayatının en büyük sırrıyla karşılaşır. Nick, bir gün insanüstü olaylar görmeye başladığında, bu durumun sıradan bir halüsinasyon olmadığını anlar. Hasta teyzesi Marie'nin ziyaretiyle birlikte, Nick, \"Grimm\" olarak bilinen ve dünyayı doğaüstü yaratıklardan korumak için nesiller boyu savaşan bir avcı soyundan geldiğini öğrenir. Bu keşif, Nick'in hem kişisel hem de profesyonel yaşamını kökten değiştirir ve onu, insanlığa yönelik tehditlerle dolu yeni bir dünyaya adım atmaya zorlar. Artık Nick, hem bir dedektif hem de bir Grimm olarak ailesinin mirasını taşımak zorundadır.",
     "cast": [
       {
-        "id": "c241",
+        "id": "c1",
         "name": "David Giuntoli",
         "character": "Nick Burkhart",
         "image": "https://filmmakinesi.to/uploads/oyuncular/david-giuntoli.jpg-thumb-detay.webp"
       },
       {
-        "id": "c242",
+        "id": "c2",
         "name": "Silas Weir Mitchell",
         "character": "Monroe",
         "image": "https://filmmakinesi.to/uploads/oyuncular/silas-weir-mitchell.jpg-thumb-detay.webp"
       },
       {
-        "id": "c243",
+        "id": "c3",
         "name": "Russell Hornsby",
         "character": "Hank Griffin",
         "image": "https://filmmakinesi.to/uploads/oyuncular/russell-hornsby.jpg-thumb-detay.webp"
       },
       {
-        "id": "c244",
+        "id": "c4",
         "name": "Sasha Roiz",
         "character": "Captain Sean Renard",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sasha-roiz.jpg-thumb-detay.webp"
@@ -2198,7 +2442,11 @@
   {
     "id": "62",
     "title": "Presumed Innocent",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.7,
     "seasons": "1 Sezon",
     "year": "2024",
@@ -2206,25 +2454,25 @@
     "description": "Chicago Savcılığı, korkunç bir cinayetin ardından içlerinden birinin baş şüpheli olmasıyla sarsılır. Sanık, bu süreçte ailesini bir arada tutabilmek için büyük bir mücadele vermek zorundadır.",
     "cast": [
       {
-        "id": "c245",
+        "id": "c1",
         "name": "Jake Gyllenhaal",
         "character": "Rusty Sabich",
         "image": "https://filmmakinesi.to/uploads/oyuncular/jake-gyllenhaal.jpg-thumb-detay.webp"
       },
       {
-        "id": "c246",
+        "id": "c2",
         "name": "Ruth Negga",
         "character": "Barbara Sabich",
         "image": "https://filmmakinesi.to/uploads/oyuncular/ruth-negga.jpg-thumb-detay.webp"
       },
       {
-        "id": "c247",
+        "id": "c3",
         "name": "Bill Camp",
         "character": "Raymond Horgan",
         "image": "https://filmmakinesi.to/uploads/oyuncular/bill-camp.jpg-thumb-detay.webp"
       },
       {
-        "id": "c248",
+        "id": "c4",
         "name": "O-T Fagbenle",
         "character": "Nico Della Guardia",
         "image": "https://filmmakinesi.to/uploads/oyuncular/o-t-fagbenle.jpg-thumb-detay.webp"
@@ -2234,7 +2482,11 @@
   {
     "id": "63",
     "title": "The Rainmaker",
-    "genres": ["Gerilim", "Dram", "Suç"],
+    "genres": [
+      "Gerilim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.2,
     "seasons": "2 Sezon",
     "year": "2025",
@@ -2242,25 +2494,25 @@
     "description": "Hukuk fakültesinden yeni mezun olan idealist Rudy Baylor, mesleğe adım atar atmaz kendini sektörün acımasız gerçekleriyle yüz yüze bulur. Kanunların zengini koruduğu bir düzende, kanser hastası genç bir adamın hakkını savunmak için dev bir sigorta şirketine karşı hayatının mücadelesine girişir. Deneyimsizliğine rağmen, arkasına aldığı tecrübeli ama şaibeli bir büro çalışanıyla birlikte devasa bir hukuk firmasını karşısına alır. Adalet arayışıyla başlayan bu dava, kısa sürede sistemin yozlaşmış çarklarına karşı verilmiş tehlikeli bir varoluş savaşına dönüşecektir.",
     "cast": [
       {
-        "id": "c249",
+        "id": "c1",
         "name": "Milo Callaghan",
         "character": "Rudy Baylor",
         "image": "https://filmmakinesi.to/uploads/oyuncular/milo-callaghan.jpg-thumb-detay.webp"
       },
       {
-        "id": "c250",
+        "id": "c2",
         "name": "Lana Parrilla",
         "character": "Jocelyn Stone",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lana-parrilla.jpg-thumb-detay.webp"
       },
       {
-        "id": "c251",
+        "id": "c3",
         "name": "Madison Iseman",
         "character": "Sarah Plankmore",
         "image": "https://filmmakinesi.to/uploads/oyuncular/madison-iseman.jpg-thumb-detay.webp"
       },
       {
-        "id": "c252",
+        "id": "c4",
         "name": "P.J. Byrne",
         "character": "Deck Shifflet",
         "image": "https://filmmakinesi.to/uploads/oyuncular/pj-byrne.jpg-thumb-detay.webp"
@@ -2270,7 +2522,11 @@
   {
     "id": "64",
     "title": "Untamed",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 7.1,
     "seasons": "1 Sezon",
     "year": "2025",
@@ -2278,25 +2534,25 @@
     "description": "\"Untamed\", geniş ve sınırsız vahşi doğada, insan yasalarını uygulamaya çalışan Ulusal Parklar Servisi'nin özel ajanı Kyle Turner'ın hikayesini anlatıyor. Turner, doğanın kendi kurallarıyla hüküm sürdüğü bu zorlu ortamda, adaleti sağlamak için mücadele ederken, hem doğanın güçleriyle hem de insan kaynaklı tehditlerle yüzleşmek zorundadır. Film, doğa ve insan arasındaki çatışmayı çarpıcı bir şekilde gözler önüne seriyor.",
     "cast": [
       {
-        "id": "c253",
+        "id": "c1",
         "name": "Eric Bana",
         "character": "Kyle Turner",
         "image": "https://filmmakinesi.to/uploads/oyuncular/eric-bana.jpg-thumb-detay.webp"
       },
       {
-        "id": "c254",
+        "id": "c2",
         "name": "Sam Neil",
         "character": "Paul Souter",
         "image": "https://filmmakinesi.to/uploads/oyuncular/sam-neill.jpg-thumb-detay.webp"
       },
       {
-        "id": "c255",
+        "id": "c3",
         "name": "Rosemarie DeWitt",
         "character": "Jill Bodwin",
         "image": "https://filmmakinesi.to/uploads/oyuncular/rosemarie-dewitt.jpg-thumb-detay.webp"
       },
       {
-        "id": "c256",
+        "id": "c4",
         "name": "Lily Santiago",
         "character": "Naya Vasquez",
         "image": "https://filmmakinesi.to/uploads/oyuncular/lily-santiago.jpg-thumb-detay.webp"
@@ -2306,33 +2562,37 @@
   {
     "id": "65",
     "title": "Count Down",
-    "genres": ["Gerlim", "Dram", "Suç"],
+    "genres": [
+      "Gerlim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.8,
     "seasons": "1 Sezon",
     "year": "2025",
     "poster": "https://www.themoviedb.org/t/p/w1280/gcSNS5cy1iOmYawIdJCzoc873rQ.jpg",
-    "description": "Günün ortasında bir İç Güvenlik Bakanlığı memuru öldürüldüğünde, LAPD dedektifi Mark Meachum, tüm kolluk kuvvetlerinden gizli ajanlarla birlikte özel bir görev gücüne katılır. Ancak katilin peşine düşerken, ortaya çıkan komplo beklenenden çok daha karanlık bir gerçeği açığa çıkarır. Bu durum, milyonlarca kişinin yaşadığı şehri kurtarmak için zamana karşı bir yarış başlatır.",
+    "description": "https://www.themoviedb.org/t/p/w1280/gcSNS5cy1iOmYawIdJCzoc873rQ.jpg",
     "cast": [
       {
-        "id": "c257",
+        "id": "c1",
         "name": "Jensen Ackles",
         "character": "Mark Meachum",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/xgOAHqDiqdZCF1BhfHaeLrd47ki.jpg"
       },
       {
-        "id": "c258",
+        "id": "c2",
         "name": "Jessica Camacho",
         "character": "Amber Oliveras",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/rmms55MpLdBWRDX8LLDTctgXUuA.jpg"
       },
       {
-        "id": "c259",
+        "id": "c3",
         "name": "Eric Dane",
         "character": "Nathan Blythe",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/cfDkMvxAdSjOdBZbd00sks4gg8z.jpg"
       },
       {
-        "id": "c260",
+        "id": "c4",
         "name": "Violett Beane",
         "character": "Evan Shepherd",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/5jalFEkEpbNxjc3HMsEYT0vQxSr.jpg"
@@ -2342,7 +2602,11 @@
   {
     "id": "66",
     "title": "The Perfect Couple",
-    "genres": ["Gizem", "Dram", "Suç"],
+    "genres": [
+      "Gizem",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.5,
     "seasons": "1 Sezon",
     "year": "2024",
@@ -2350,25 +2614,25 @@
     "description": "Elin Hilderbrand’ın 2018 tarihli ve New York Times Çok Satanlar Listesi'ne giren romanından uyarlanan \"The Perfect Couple\", Nantucket’ın en zengin ailelerinden birine gelin giden Amelia Sacks’ın hikayesini anlatıyor. Ünlü bir roman yazarı olan ve damadın annesi Greer Garrison Winbury, sosyetenin dillere destan düğünü için hiçbir masraftan kaçınmaz. Ancak, sahilde bir cesedin bulunmasıyla, herkesin şampanya dolu hayalleri hızla karanlık bir şüpheye dönüşür. Sırlar açığa çıktıkça, Greer’in romanlarından fırlamış gibi hissettiren bir polis soruşturması başlar ve bir anda herkes şüpheli konumuna düşer.",
     "cast": [
       {
-        "id": "c261",
+        "id": "c1",
         "name": "Nicole Kidman",
         "character": "Greer Garrison",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/4KSQDodyBtTDMaREYgMdWD1LbH1.jpg"
       },
       {
-        "id": "c262",
+        "id": "c2",
         "name": "Eve Hewson",
         "character": "Amelia Sacks",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/1OlMfQrXEujIPTBUWt3AM0J0hJa.jpg"
       },
       {
-        "id": "c263",
+        "id": "c3",
         "name": "Liew Schreiber",
         "character": "Tag Winbury",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/26G7QjSb5ZazgWb9XB2X6SwcILQ.jpg"
       },
       {
-        "id": "c264",
+        "id": "c4",
         "name": "Billy Howle",
         "character": "Benji Winbury",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/oThU8PRDz0YvsINvN6YD2qAoKy3.jpg"
@@ -2378,7 +2642,11 @@
   {
     "id": "67",
     "title": "Parish",
-    "genres": ["Gerilim", "Dram", "Suç"],
+    "genres": [
+      "Gerilim",
+      "Dram",
+      "Suç"
+    ],
     "rating": 6.3,
     "seasons": "1 Sezon",
     "year": "2024",
@@ -2386,25 +2654,25 @@
     "description": "Gray Parish, geçmişinde suç dolu bir yaşamı geride bırakmış ve ailesine bağlı bir babadır. Ancak, oğlunun acımasızca öldürülmesi, onu eski alışkanlıklarına geri döndürür. Bu trajedi, Gray'in intikam arayışına sürüklenmesine neden olur ve bu süreç, olaylara karışan herkes için tehlikeli sonuçlar doğurur.",
     "cast": [
       {
-        "id": "c265",
+        "id": "c1",
         "name": "Giancarlo Esposito",
         "character": "Gracian Parish",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
       },
       {
-        "id": "c266",
+        "id": "c2",
         "name": "Zackary Momoh",
         "character": "Shepherd Tongai",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/8dKgzZvLUs29RTaEX9xuReQeJeP.jpg"
       },
       {
-        "id": "c267",
+        "id": "c3",
         "name": "Paula Malcomson",
         "character": "Rose Parish",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/khHIFNOhMUBICBgimAIHvADqCcp.jpg"
       },
       {
-        "id": "c268",
+        "id": "c4",
         "name": "Skeet Ulrich",
         "character": "Colin Broussard",
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/moyTBJUTl82PaAhm8aHGwlvKr7r.jpg"
