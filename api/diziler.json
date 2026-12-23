@@ -2678,5 +2678,41 @@
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/moyTBJUTl82PaAhm8aHGwlvKr7r.jpg"
       }
     ]
+  },
+  {
+    "id": "68",
+    "title": "Alert: Missing Persons Unit",
+    "genres": ["Aksiyon", "Dram", "Suç"],
+    "rating": 6.1,
+    "seasons": "3 Sezon",
+    "year": "2023",
+    "poster": "https://www.themoviedb.org/t/p/w1280/lLRC3GSYiFVHsxgc9tvmR6WjcOu.jpg",
+    "description": "Nikki Parker, kayıp oğlunu bulma umuduyla Los Angeles Polis Departmanı'nın Kayıp Kişiler Birimi'ne katılır. Kendi acısını bir kenara koyarak, diğer insanların da kaybettikleri sevdiklerini bulmalarına yardımcı olur. Bu süreçte, hem oğluna ulaşma yolunda ilerler, hem de başkalarına umut ışığı olur.",
+    "cast": [
+      {
+        "id": "c1",
+        "name": "Scott Caan",
+        "character": "Dt. Jason Grant",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/hX5X4K7BfzOOGcxiNQ24EpPZrfC.jpg"
+      },
+      {
+        "id": "c2",
+        "name": "Ryan Broussard",
+        "character": "Dt. Mike Sherman",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/9IJCebw6L5GTUfPEoonKYqwRQC6.jpg"
+      },
+      {
+        "id": "c3",
+        "name": "Adeola Role",
+        "character": "Dt. Kemi Adebayo",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/lvoJKNmhLRe3h8UzfYNmDfSDSw6.jpg"
+      },
+      {
+        "id": "c4",
+        "name": "Dania Ramirez",
+        "character": "Capt. Nikki Batista",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/jfRcoVQLnLb90fnUr3waktfRUYE.jpg"
+      }
+    ]
   }
 ]
