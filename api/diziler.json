@@ -2714,5 +2714,41 @@
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/jfRcoVQLnLb90fnUr3waktfRUYE.jpg"
       }
     ]
+  },
+  {
+    "id": "69",
+    "title": "Justified: City Primeval",
+    "genres": ["Gizem", "Dram", "Suç"],
+    "rating": 7.3,
+    "seasons": "1 Sezon",
+    "year": "2023",
+    "poster": "https://www.themoviedb.org/t/p/w1280/uTp9cMxFMCk5b7alKb2m5wHaGxb.jpg",
+    "description": "Kentucky'den ayrıldıktan sekiz yıl sonra Miami'de yeni bir hayat kuran Givens, polis memurluğu görevine devam ederken bir yandan da 14 yaşındaki kızına yarı zamanlı babalık yapmaktadır. Florida otoyolunda yaşadığı beklenmedik bir olay, onu Detroit'e sürükler. Burada, daha önce Detroit polisinin elinden kurtulmayı başarmış ve tekrar kaçmayı planlayan tehlikeli sosyopat Clement Mansell, namı diğer \"The Oklahoma Wildman\" ile karşılaşır.",
+    "cast": [
+      {
+        "id": "c1",
+        "name": "Timothy Olyphant ",
+        "character": "Raylan Givens",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/ccQzw9I1BYBv0HHVJr4cvAWjtkI.jpg"
+      },
+      {
+        "id": "c2",
+        "name": "Aunjanue Ellis-Taylor",
+        "character": "Carolyn",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/e54DfgDyS67xdtomYODFule6Ofa.jpg"
+      },
+      {
+        "id": "c3",
+        "name": "Body Holbrook",
+        "character": "Clement Mansell",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/xmkpedcct3ey1d1HGDNsUMQPHcB.jpg"
+      },
+      {
+        "id": "c4",
+        "name": "Adelaide Clemens",
+        "character": "Sandy",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/2aMyX4yBZznrSgtv7nj0A8bz2tu.jpg"
+      }
+    ]
   }
 ]
