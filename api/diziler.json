@@ -2750,5 +2750,41 @@
         "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/2aMyX4yBZznrSgtv7nj0A8bz2tu.jpg"
       }
     ]
+  },
+  {
+    "id": "70",
+    "title": "Only Murders in the Building",
+    "genres": ["Komedi", "Dram", "Suç"],
+    "rating": 7.8,
+    "seasons": "6 Sezon",
+    "year": "2021",
+    "poster": "https://www.themoviedb.org/t/p/w1280/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+    "description": "Steve Martin ve Grace and Frankie’nin senaristlerinden John Hoffman’ın yarattığı bu komedi dizisi, gerçek bir suç hikâyesini mizahi bir bakış açısıyla ele alıyor. Dizide, Charles, Oliver ve Mabel adında üç yabancı (Steve Martin, Martin Short ve Selena Gomez) merkezde yer alıyor. Yukarı Batı Yakası’ndaki lüks apartmanlarında meydana gelen şüpheli bir ölümle karşılaşan üçlü, bu olayın bir cinayet olabileceğinden şüphelenerek gerçeği ortaya çıkarmak için harekete geçer. Kendi podcast’lerini kaydederek davayı belgelendirirler, bu sırada binanın geçmişine dair karmaşık sırları da açığa çıkarırlar. Aralarındaki yalanlar birer birer çözülürken, üçlü, cinayetin ipuçlarını çözmek için zamana karşı yarışır. Ancak içlerinden birinin katil olabileceğini fark etmeleri, olayların seyrini bambaşka bir yöne taşır.",
+    "cast": [
+      {
+        "id": "c1",
+        "name": "Steve Martin",
+        "character": "Charles-Haden",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/d0KthX8hVWU9BxTCG1QUO8FURRm.jpg"
+      },
+      {
+        "id": "c2",
+        "name": "Martin Short",
+        "character": "Oliver Putnam",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/vWoZIOk7K8TSKu1IN90akswsWjZ.jpg"
+      },
+      {
+        "id": "c3",
+        "name": "Selena Gomez",
+        "character": "Mabel Mora",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
+      },
+      {
+        "id": "c4",
+        "name": "Michael Cyril",
+        "character": "Howard Morris",
+        "image": "https://media.themoviedb.org/t/p/w276_and_h350_face/nQ5CDkwEpLoscUNKq2xbu0u1UvD.jpg"
+      }
+    ]
   }
 ]
